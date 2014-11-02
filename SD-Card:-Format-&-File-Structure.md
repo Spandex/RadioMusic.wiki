@@ -1,4 +1,6 @@
 - SD Card can be Fat16 or Fat32 formatted. Most SD cards come Fat32 formatted, so you don't need to do anything 
+- They can be up to 32gb 
+- 32gb in the format described below = approximately 100 hours of recording time, 200 x 30 minute files or 16 banks x  12 x  30 minute files. 
 - Files should be: 
     - Mono
     - 16 Bit 
