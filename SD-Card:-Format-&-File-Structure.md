@@ -12,3 +12,8 @@
 - Each folder becomes a bank on the module 
 - Banks are created in xx order [to come] 
 - Each folder can contain up to xx files. More files make it harder to accurately select the files with the knob or control voltage 
+
+Backlog: 
+- Load normal Wav files
+- Automatically handle different bit depths / sample rates 
+- Load compressed mp3/flac files 
