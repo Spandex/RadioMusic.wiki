@@ -11,6 +11,7 @@
 
 ### Back board 
 - Randomly two types of 100n caps - spacing wrong if want ceramic 100ns 
+- Voltage regulator is labelled wrongly - should be 78L05 
 
 ### Panel 
 - Type is slightly low resolution 
