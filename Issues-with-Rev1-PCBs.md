@@ -5,7 +5,7 @@
 - LEDS a little bright - maybe 2.2k resistors 
 
 ### Front board 
-- Both CVs are not properly grounded -R21 & R10 should go to GND_F, instead they go to GND 
+- **Both CVs are wrongly grounded -R21 & R10 should go to GND_F, instead they go to GND. Fix: Add a small wire to connect the legs of R13 and R10 at the 'careful with' side** 
 - SD Card - bigger holes are slightly off - buildable but slightly offset 
 - Seems like Tune & Start CVs are swapped - easy software fix but mysterious
 
