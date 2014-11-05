@@ -15,6 +15,8 @@
 Implement new SD directory system 
 - Only load required directories 
 - Only scan current directory 
+- Fix crash on entering empty folder 
+
 
 Save settings 
 - Retain playhead position after powerup 
