@@ -14,7 +14,23 @@
 - Banks are created in xx order [to come] 
 - Each folder can contain up to xx files. More files make it harder to accurately select the files with the knob or control voltage 
 
-Backlog: 
+## Creating headerless .raw wav files in Audacity 
+- Open your source file - i.e. a stereo MP3
+- Ensure Project Rate is set to 44100 (Bottom left hand corner of the screen) 
+- Mix to Mono (Tracks / Stereo Track to Mono) 
+- You may want to apply some audio compression to even out levels
+- You can remove any silence from the sample using Effect / Truncate Silence
+- Normalise (Effect / Normalise - I normally choose -0.1dB)
+- Once the file is ready, choose: 
+    - File / Export
+    - Format: "Other Uncompressed Files" 
+    - Options
+    - Header: "RAW (header-less)"
+    - Encoding: "Signed 16-bit PCM" 
+    - The resulting file will have a .raw suffix. You can't double click to open it again in Audacity, you have to use File / Import / Import Raw Data 
+
+
+### Backlog 
 - Load normal Wav files
 - Automatically handle different bit depths / sample rates 
 - Load compressed mp3/flac files 
