@@ -1,4 +1,5 @@
 Welcome to the RadioMusic wiki!
 
-1 [[Formatting and setting up the SD Card|SD-Card:-Format-&-File-Structure]]
+- [[Formatting and setting up the SD Card|SD-Card:-Format-&-File-Structure]]
+- [[Issues with Rev1 PCBs|Issues-with-Rev1-PCBs]]
 
