@@ -1,4 +1,4 @@
-## How to set up files on the Micro SD Card 
+## Setting up files on the Micro SD Card 
 - SD Card can be Fat16 or Fat32 formatted. Most SD cards come Fat32 formatted, so you don't need to do anything 
 - They can be up to 32gb 
 - 32gb in the format described below = approximately 100 hours of recording time, 200 x 30 minute files or 16 banks x  12 x  30 minute files. 
@@ -18,7 +18,7 @@
 - Open your source file - i.e. a stereo MP3
 - Ensure Project Rate is set to 44100 (Bottom left hand corner of the screen) 
 - Mix to Mono (Tracks / Stereo Track to Mono) 
-- You may want to apply some audio compression to even out levels
+- You may want to apply some audio compression to even out levels (Effect / Compressor). Radio recordings are often aggressively compressed, as you'll see if you import FM radio recordings. 
 - You can remove any silence from the sample using Effect / Truncate Silence
 - Normalise (Effect / Normalise - I normally choose -0.1dB)
 - Once the file is ready, choose: 
