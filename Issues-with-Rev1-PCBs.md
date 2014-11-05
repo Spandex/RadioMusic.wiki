@@ -6,6 +6,7 @@
 
 ### Front board 
 - **Both CVs are wrongly grounded -R21 & R10 should go to GND_F, instead they go to GND. Fix: Add a small wire to connect the legs of R13 and R10 at the 'careful with' side** 
+- Some noise on CV inputs - perhaps reduce size of pulldown R21 and R10 resistors. 
 - SD Card - bigger holes are slightly off - buildable but slightly offset 
 - Seems like Tune & Start CVs are swapped - easy software fix but mysterious
 
