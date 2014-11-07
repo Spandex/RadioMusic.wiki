@@ -28,7 +28,7 @@ All the parts are relatively straightforward once you have the Eurorack specific
 | 2   | 200k                 | 1/4W Resistor                              | R10, R21                     | 660-MF1/4DCVTR2003F                             |
 | 2   | 220R                 | 1/4W Resistor                              | R17, R18                     | 660-MF1/4DCT52R2200F                            |
 | 1   | 330K                 | 1/4W Resistor                              | R5                           | 660-MF1/4DCT52R3303F                            |
-| 2   | 47R                  | 1/4W Resistor                              | R1, R2                       | 660-MF1/4CCT52R47R0F                            |
+| 2   | 47R                  | 1/4W Resistor                              | R1, R2                       | 660-MFS1/4DCT52R47R0                            |
 | 2   | 8.2k                 | 1/4W Resistor                              | R3, R4                       | 660-MF1/4DCT52R8201F                            |
 | 1   |                      | Teensy 3.1                                 | U1                           | pjrc.com, Cool Components or OSHPark            |
 |     |                      | Pins or stackable long pins for Teensy     |                              |                                                 |
