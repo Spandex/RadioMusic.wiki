@@ -1,3 +1,5 @@
+All the parts are relatively straightforward once you have the Eurorack specific sockets and vertical pots - both available from Thonk. The only tricky and critical part is the [vertical SD Card Reader from Yamaichi](http://www.yamaichi.de/?id=301&L=0), which I've only found available in small numbers from [Acme in Italy](www.acmesystems.it/catalog_sdcard). 
+
 [Click to load as a Mouser Project](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=c741f9b048)
 (Updated Nov 2014)
 
