@@ -1,3 +1,6 @@
+[Click to load as a Mouser Project](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=c741f9b048)
+(Updated Nov 2014)
+
 | Qty | Value                | Device                                     | Parts                        | Mouser Part #                                   |
 |-----|----------------------|--------------------------------------------|------------------------------|-------------------------------------------------|
 | 1   |                      | 5 x 2 Power Header                         | SV1                          | 649-67997-210HLF                                |
