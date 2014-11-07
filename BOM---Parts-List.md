@@ -21,7 +21,7 @@ All the parts are relatively straightforward once you have the Eurorack specific
 | 2   | 40 pins (cut to fit) | 36 Pin Male Header                         |                              | 649-68000-436HLF                                |
 | 2   | 36 pins (cut to fit) | 36 pin Female Header                       |                              | 517-929974-01-36-RK                             |
 | 2   | FUSE                 | 200ma PTC Poly Fuse                        | F1, F2                       | 652-MFR020-LF                                   |
-| 3   | 100k                 | 1/4W Resistor                              | R9, R19, R20                 | 660-MF1/4DC1003F                                |
+| 3   | 100k                 | 1/4W Resistor                              | R9, R19, R20                 | 660-MF1/4LCT52R104G                             |
 | 1   | 10k                  | 1/4W Resistor                              | R8                           | 660-MF1/4DCT52A1002F                            |
 | 1   | 1K                   | 1/4W Resistor                              | R7                           | 660-MF1/4DCT52R1001F                            |
 | 5   | 2k                   | 1/4W Resistor                              | R11, R12, R13, R14, R15      | 660-MF1/4LCT52R202J                             |
