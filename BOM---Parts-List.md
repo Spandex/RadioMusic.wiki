@@ -31,3 +31,5 @@
 | 1   | TL074                | TL074 Quad Op Amp                                    | IC4                                   | Mouser             | 595-TL074CN                                                                           |
 | 1   | VERT_SD_CARD         | YAMAICHI PJS008U-3000-0                              | Vertical SD Card Holder               |                    | Available as MSD-HOLDER-3  from Acme Italy:  http://www.acmesystems.it/catalog_sdcard |
 | 4   |                      | Thonkiconn Socket                                    | CHANNEL-CV, OUTPUT, RESET-CV, TIME-CV |                    | Available from Thonk                                                                  |
+
+Table created at: http://www.tablesgenerator.com/markdown_tables
