@@ -18,7 +18,7 @@ All the parts are relatively straightforward once you have the Eurorack specific
 | 2   | 10uf                 | Electrolytic Cap                           | C6, C7                       | Panasonic ECE-A1EKS100                          |
 | 1   |                      | C&K D6 SPST Momentary Key Switches         | RESET                        | 611-D6R60F1LFS                                  |
 | 5   |                      | 3mm LEDs                                   | LED1, LED2, LED3, LED4, LED5 | 604-WP710A10ID                                  |
-| 2   | 40 pins (cut to fit) | 40 Pin Male Header                         |                              | 571-9-146282-0                                  |
+| 2   | 40 pins (cut to fit) | 36 Pin Male Header                         |                              | 649-68000-436HLF                                |
 | 2   | 36 pins (cut to fit) | 36 pin Female Header                       |                              | 517-929974-01-36-RK                             |
 | 2   | FUSE                 | 200ma PTC Poly Fuse                        | F1, F2                       | 652-MFR020-LF                                   |
 | 3   | 100k                 | 1/4W Resistor                              | R9, R19, R20                 | 660-MF1/4DC1003F                                |
