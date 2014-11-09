@@ -1,0 +1,41 @@
+John Cage 
+- Credo in Us: "The instrumentation for the original performance included... a fourth performer operating a radio and a phonograph... use any station but avoid news programs in the case of a 'national emergency'.
+- Imaginary Landscape No. 4 (March No. 2), for 12 radios, 24 performers and a conductor (April 1951): "Cage raised his baton and began beating time. The performers diligently twisted knobs and dials, sweeping around the airwaves and manipulating volume. What the audience heard was the gentle crackle and hiss of radio static as the players glided between stations. Occasionally there was a burst of speech, a snatch of music, the reassuring flurry of violins playing a sweet, late-night melody. The audience giggled, coughed, and applauded wildly when a recognisable fragment of Mozart blasted out." 
+- Speech 1955, for news reader and 5 radios (November 1955)
+- Radio Music, for 1 to 8 performers using radios (May 1956)
+
+From [Conversing with Cage](http://monoskop.org/log/?p=4822)  
+*How did you develop in the early fifties the notion of using radio as a musical instrument?*  
+There was a tendency through the whole twentieth century, from the Futurists on, to use noises, anything that produced sound, as a musical instrument. It wasn’t really a leap on my part; it was, rather, simply opening my ears to what was in the air.  
+*Do you remember your thinking at that time?*  
+Yes, my thinking was that I didn’t like the radio and that I would be able to like it if I used it in my work. That’s the same kind of thinking that we ascribe to the cave dwellers in their drawings of the frightening animals on the walls—that through making the pictures of them that they would come to terms with them.  
+*Now why did you choose twelve radios, rather than just one, for Imaginary Landscape No. 4?*  
+There’re so many possible answers; I don’t remember which one was in my head. One is the twelve tones of the octave, and the other is the twelve disciples, and so on. It seemed like a reasonable number.  
+*Didn’t you have two operators for each radio?*  
+Right. One controlled kilocycles and the other controlled the tone control and the volume.  
+*Were those twenty-four radio-performers musicians?*  
+Yes, they were. They could all read notes, and there was a conductor who was beating 4/4 time.  
+*Who was he?*  
+I was doing it.  
+*My recollection is that there was something special about what time of day this performance was.*  
+The first performance had almost no sound in it. Two friends of mine at the time, Henry Cowell and Virgil Thomson, both attributed the absence of sound to the fact that it was late at night—it was nearly midnight. However, I knew that the piece was essentially quiet through the use of chance operations and that there was very little sound in it, even in broad daylight, so to speak. The volume levels would always be very low.  
+*What about your other works for radio at that time.*  
+Radio Music [1956] and Speech [1955] “for five radios and newsreader. They’re slightly different, but the radio piece was written more or less to please the people who were disturbed over the Imaginary Landscape No. 4 because it was so quiet. I forget what I did, but it can be played so as to be loud  
+
+
+
+Karlheinz Stockhausen 
+- Kurzwellen (Short Waves), for six players with shortwave receivers and live electronics (1968): "For Cage, the type of radio is a matter of indifference, since their purpose is merely to fill in prescribed time units with any sort of sound at all. Stockhausen, on the other hand, prescribed short-wave receivers because of their capability of bringing in broadcasts from far away, and for the rich variety of available sounds. These sounds are also not used indiscriminately: the performers are to search for and select only materials suitable for improvisational transformations... For the Beethoven bicentennial in 1970, Stockhausen created a version of Kurzwellen that supposed a special case in which all radio stations just happened to be broadcasting material by Beethoven. This version is known variously as Kurzwellen mit Beethoven, Kurzwellen mit Beethoven-Musik, Stockhoven-Beethausen, and Opus 1970 (Hopp 1998, 263). In order to produce this situation, Stockhausen replaced the radios with four different tape collages of excerpts from Beethoven compositions interspersed with readings (by Stockhausen) from the Heiligenstadt Testament, subjected to a variety of electronic transformations to simulate the effect of short-wave transmissions. These tapes could be "tuned in and out" by the performers, just like radio transmissions."
+ 
+
+
+
+
+
+
+
+Sources:   
+http://www.theguardian.com/music/2009/aug/06/john-cage-symphony-for-radios  
+http://en.wikipedia.org/wiki/List_of_compositions_by_John_Cage  
+http://en.wikipedia.org/wiki/Kurzwellen  
+http://monoskop.org/log/?p=4822
