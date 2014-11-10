@@ -1,7 +1,7 @@
 ##Populating the boards
 
 ###Front Board 
-- The front board is the one with the sockets and Pots on it
+- The front board is the one with the sockets and pots on it
 - The top of the board is the side with the sockets, the bottom of the board has the big logo 
 - All the components apart from the pin headers go on the top of the board (so you solder on the bottom) 
 - Start by populating all the resistors and BAT42 diodes
@@ -18,18 +18,16 @@
     - Before soldering the legs, put the front panel on. Finger tighten the nuts on the sockets and pots
     - Put the LEDs into place pointing through the holes in the front panel, and carefully solder them into place. 
 
-Congratulations. The front PCB is complete. 
+Congratulations. You're half way there. 
  
 ###Back Board 
+- The back board is the one with the Teensy and the power header on it 
+- The top of the board is the ferrite beads and the TL074 IC. The bottom of the board has a logo, the Teensy and the power connector. 
+- Install the ferrites, resistors and diodes first, being careful to get the diodes the right way around. The big black 1N4001 diodes go at the top of the board in the power supply section. The little glass BAT42 diodes are behind the Teensy at the bottom. 
+- Capacitors next. Don't confuse the 1n (1000pf / 102) with the 100n (0.1uf / 104). There are two kind of 100n capacitor; the box-shaped poly caps go in the audio path, the cheap ceramics are used in the power supply. The electrolytic 10Uf capacitors need to be the right way round - the short wire goes into the hole marked -. 
 
 
-- Which side is which?
-    Front Board
-    Back Board 
-- Resistors 
-- Capacitors 
-- Other components 
-- Headers 
+
 
 ##Mounting the Teensy 
 - Direct soldering 
