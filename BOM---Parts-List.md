@@ -3,6 +3,14 @@ All the parts are relatively straightforward once you have the Eurorack specific
 [Click to load as a Mouser Project](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=c741f9b048)
 (Updated Nov 2014)
 
+Notes on Nov 2014 Mouser Order:  
+- 200k Resistors 660-mf1/4dcvtr2003f = strange vertical format, not usable 
+- Doesn't agree with rev1 PCBs: LED resistors ordered are 2k 
+- Switches are BLUE! 
+- 47R resistors are weirdly tiny 
+
+
+
 | Qty | Value                | Device                                     | Parts                        | Mouser Part #                                   |
 |-----|----------------------|--------------------------------------------|------------------------------|-------------------------------------------------|
 | 1   |                      | 5 x 2 Power Header                         | SV1                          | 649-67997-210HLF                                |
