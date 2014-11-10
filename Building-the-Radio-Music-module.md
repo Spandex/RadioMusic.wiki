@@ -25,7 +25,8 @@ Congratulations. You're half way there.
 - The top of the board is the ferrite beads and the TL074 IC. The bottom of the board has a logo, the Teensy and the power connector. 
 - Install the ferrites, resistors and diodes first, being careful to get the diodes the right way around. The big black 1N4001 diodes go at the top of the board in the power supply section. The little glass BAT42 diodes are behind the Teensy at the bottom. 
 - Capacitors next. Don't confuse the 1n (1000pf / 102) with the 100n (0.1uf / 104). There are two kind of 100n capacitor; the box-shaped poly caps go in the audio path, the cheap ceramics are used in the power supply. The electrolytic 10Uf capacitors need to be the right way round - the short wire goes into the hole marked -. 
-
+- NB: The Rev1 PCB silkscreen for the 78L05 regulator is WRONG - solder it in the other way around.  
+- Finish the board by adding the IC socket, fuses and, on the back the Power header and trimmer 
 
 
 
