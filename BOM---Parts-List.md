@@ -8,6 +8,7 @@ Notes on Nov 2014 Mouser Order:
 - Doesn't agree with rev1 PCBs: LED resistors ordered are 2k 
 - Switches are BLUE! 
 - 47R resistors are weirdly tiny 
+- Only 1 x 100n ceramic, should be 2 
 
 
 
