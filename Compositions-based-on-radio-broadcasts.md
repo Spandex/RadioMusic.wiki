@@ -1,4 +1,4 @@
-John Cage 
+##John Cage 
 
 "At one point, Cage rose up from below the stage on a hydraulic platform playing the piano. People were furious. I was flabbergasted. He used a radio as one of his instruments, too. At one moment he turned it on and got the voice of the Pope asking for peace in the world. It was a wonderful moment. One man strode down the aisle with a cane. He hit the piano and said, “Now I am a composer!” I guess you could say that concert blew my mind. I stopped writing music for a year."  *Alvin Lucier, [Music 109](http://monoskop.org/log/?p=12720)*
 
@@ -27,7 +27,7 @@ Radio Music [1956] and Speech [1955] “for five radios and newsreader. They’r
 
 
 
-Karlheinz Stockhausen 
+##Karlheinz Stockhausen 
 - Kurzwellen (Short Waves), for six players with shortwave receivers and live electronics (1968): "For Cage, the type of radio is a matter of indifference, since their purpose is merely to fill in prescribed time units with any sort of sound at all. Stockhausen, on the other hand, prescribed short-wave receivers because of their capability of bringing in broadcasts from far away, and for the rich variety of available sounds. These sounds are also not used indiscriminately: the performers are to search for and select only materials suitable for improvisational transformations... For the Beethoven bicentennial in 1970, Stockhausen created a version of Kurzwellen that supposed a special case in which all radio stations just happened to be broadcasting material by Beethoven. This version is known variously as Kurzwellen mit Beethoven, Kurzwellen mit Beethoven-Musik, Stockhoven-Beethausen, and Opus 1970 (Hopp 1998, 263). In order to produce this situation, Stockhausen replaced the radios with four different tape collages of excerpts from Beethoven compositions interspersed with readings (by Stockhausen) from the Heiligenstadt Testament, subjected to a variety of electronic transformations to simulate the effect of short-wave transmissions. These tapes could be "tuned in and out" by the performers, just like radio transmissions."
  
 
