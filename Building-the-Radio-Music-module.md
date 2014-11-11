@@ -26,10 +26,15 @@ Congratulations. You're half way there.
 - Install the ferrites, resistors and diodes first, being careful to get the diodes the right way around. The big black 1N4001 diodes go at the top of the board in the power supply section. The little glass BAT42 diodes are behind the Teensy at the bottom. 
 - Capacitors next. Don't confuse the 1n (1000pf / 102) with the 100n (0.1uf / 104). There are two kind of 100n capacitor; the box-shaped poly caps go in the audio path, the cheap ceramics are used in the power supply. The electrolytic 10Uf capacitors need to be the right way round - the short wire goes into the hole marked -. 
 - NB: The Rev1 PCB silkscreen for the 78L05 regulator is WRONG - solder it in the other way around.  
-- Finish the board by adding the IC socket, fuses and, on the back the Power header and trimmer 
+- Add the IC socket, fuses and, on the back, the Power header and trimmer
+- Finally, add the female socket to the FRONT of the board
+    - Place the female socket onto the front PCB and cut to fit both sides 
+    - Put the two boards together - you may have to fold the fuses in a little to fit 
+    - Solder the female sockets onto the back board 
 
-
+Congratulations. You're nearly done.  
 
 ##Mounting the Teensy 
-- Direct soldering 
-- Sockets 
+- There are two ways to mount the Teensy: 
+    - The neatest and most secure is to solder it directly to the module
+    - But if you're worried about mounting a £20 module permanently, you can use female pin sockets to make a socket for the Teensy. Build the socket on the Teensy, then solder it into place on the module. Remove the Teensy before testing the module - be careful not to bend any pins.  
