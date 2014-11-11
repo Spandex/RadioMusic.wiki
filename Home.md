@@ -11,6 +11,6 @@
 1. [[Reprogramming the module|Reprogramming-the-module]]  
 
 ##Background
-1. [[Compositions based on radio broadcasts|Compositions-based-on-radio-broadcasts]]
+1. [[John Cage, Stockhausen and music from radio|Compositions-based-on-radio-broadcasts]]
 
 
