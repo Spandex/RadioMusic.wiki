@@ -1,4 +1,7 @@
 John Cage 
+
+"At one point, Cage rose up from below the stage on a hydraulic platform playing the piano. People were furious. I was flabbergasted. He used a radio as one of his instruments, too. At one moment he turned it on and got the voice of the Pope asking for peace in the world. It was a wonderful moment. One man strode down the aisle with a cane. He hit the piano and said, “Now I am a composer!” I guess you could say that concert blew my mind. I stopped writing music for a year."  *Alvin Lucier, [Music 109](http://monoskop.org/log/?p=12720)*
+
 - Credo in Us: "The instrumentation for the original performance included... a fourth performer operating a radio and a phonograph... use any station but avoid news programs in the case of a 'national emergency'.
 - Imaginary Landscape No. 4 (March No. 2), for 12 radios, 24 performers and a conductor (April 1951): "Cage raised his baton and began beating time. The performers diligently twisted knobs and dials, sweeping around the airwaves and manipulating volume. What the audience heard was the gentle crackle and hiss of radio static as the players glided between stations. Occasionally there was a burst of speech, a snatch of music, the reassuring flurry of violins playing a sweet, late-night melody. The audience giggled, coughed, and applauded wildly when a recognisable fragment of Mozart blasted out." 
 - Speech 1955, for news reader and 5 radios (November 1955)
