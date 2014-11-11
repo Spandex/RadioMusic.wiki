@@ -1,9 +1,10 @@
 ##Populating the boards
 
-![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/46.jpg)  
-Rev 1 boards 
+![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/48.jpg)  
+Tops of Rev 1 boards 
 
-![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/45.jpg)  
+![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/47.jpg)  
+Bottoms of Rev 1 boards 
 
 ###Front Board 
 - The front board is the one with the sockets and pots on it
