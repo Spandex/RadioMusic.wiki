@@ -20,13 +20,13 @@ The first performance had almost no sound in it. Two friends of mine at the time
 *What about your other works for radio at that time.*  
 Radio Music [1956] and Speech [1955] “for five radios and newsreader. They’re slightly different, but the radio piece was written more or less to please the people who were disturbed over the Imaginary Landscape No. 4 because it was so quiet. I forget what I did, but it can be played so as to be loud  
 *Your catalogue of twenty years ago says that in Radio Music "durations of tunings are free,but each is to be expressed by maximum amplitude.*   
-It does? Well then it's obvious that that's what it was. If people wanted radios to be loud, that was the piece to play.
+It does? Well then it's obvious that that's what it was. If people wanted radios to be loud, that was the piece to play.  
 *How did your writing these pieces change your attitude to radio, at least in your persona life?*  
-JC: It made it possible for me to listen to radio with great interest, no matter what it was doing.
+JC: It made it possible for me to listen to radio with great interest, no matter what it was doing.  
 *And what did you listen to then?*  
-Anything that I happened to hear. I didn't myself turn on a radio to listen to it; but when I was going through the streets or when a neighbour was playing the radio, and so forth, I listened as though I were listening to a musical instrument. 
-*Did radio become a favourite musical instrument?*  
-Almost as favoured by me as the sounds of traffic.
+Anything that I happened to hear. I didn't myself turn on a radio to listen to it; but when I was going through the streets or when a neighbour was playing the radio, and so forth, I listened as though I were listening to a musical instrument.   
+**Did radio become a favourite musical instrument?**  
+**Almost as favoured by me as the sounds of traffic.**
 
 - Credo in Us: "The instrumentation for the original performance included... a fourth performer operating a radio and a phonograph... use any station but avoid news programs in the case of a 'national emergency'.
 - Imaginary Landscape No. 4 (March No. 2), for 12 radios, 24 performers and a conductor (April 1951): "Cage raised his baton and began beating time. The performers diligently twisted knobs and dials, sweeping around the airwaves and manipulating volume. What the audience heard was the gentle crackle and hiss of radio static as the players glided between stations. Occasionally there was a burst of speech, a snatch of music, the reassuring flurry of violins playing a sweet, late-night melody. The audience giggled, coughed, and applauded wildly when a recognisable fragment of Mozart blasted out." 
