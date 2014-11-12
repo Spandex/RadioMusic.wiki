@@ -30,9 +30,11 @@ Radio Music [1956] and Speech [1955] “for five radios and newsreader. They’r
 ##Karlheinz Stockhausen 
 - Kurzwellen (Short Waves), for six players with shortwave receivers and live electronics (1968): "For Cage, the type of radio is a matter of indifference, since their purpose is merely to fill in prescribed time units with any sort of sound at all. Stockhausen, on the other hand, prescribed short-wave receivers because of their capability of bringing in broadcasts from far away, and for the rich variety of available sounds. These sounds are also not used indiscriminately: the performers are to search for and select only materials suitable for improvisational transformations... For the Beethoven bicentennial in 1970, Stockhausen created a version of Kurzwellen that supposed a special case in which all radio stations just happened to be broadcasting material by Beethoven. This version is known variously as Kurzwellen mit Beethoven, Kurzwellen mit Beethoven-Musik, Stockhoven-Beethausen, and Opus 1970 (Hopp 1998, 263). In order to produce this situation, Stockhausen replaced the radios with four different tape collages of excerpts from Beethoven compositions interspersed with readings (by Stockhausen) from the Heiligenstadt Testament, subjected to a variety of electronic transformations to simulate the effect of short-wave transmissions. These tapes could be "tuned in and out" by the performers, just like radio transmissions."
  
-##Radio and ambient music 
+##Other inspiration
 
-Alvin Lucier on Morton Feldman: "He told me once that he got the idea for this piece while sitting on the beach at Far Rockaway, Long Island. Occasionally the wind would blow sounds his way, fragments of conversations, music from transistor radios. You’ve had that experience haven’t you? It’s just beautiful when a little sound comes to you on the wind."
+Alvin Lucier talking about Morton Feldman: "He told me once that he got the idea for this piece while sitting on the beach at Far Rockaway, Long Island. Occasionally the wind would blow sounds his way, fragments of conversations, music from transistor radios. You’ve had that experience haven’t you? It’s just beautiful when a little sound comes to you on the wind."
+
+Brian Eno recorded US radio broadcasts to use on My Life in the Bush of Ghosts 
 
 
 
