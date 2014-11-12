@@ -1,3 +1,5 @@
+![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/00.jpg)  
+
 ##Building the module 
 1. [[Parts List|BOM---Parts-List]]
 1. [[Preparing your Teensy 3.1|Preparing-the-Teensy-3.1]]
