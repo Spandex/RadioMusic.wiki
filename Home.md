@@ -17,4 +17,4 @@
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/cage.jpg)
 
-John Cage performing Variations VII in 1966 (from the [http://www.fondation-langlois.org/html/e/page.php?NumPage=611](Langlois Foundation)) 
+John Cage performing Variations VII in 1966 (from the [Langlois Foundation](http://www.fondation-langlois.org/html/e/page.php?NumPage=611)) 
