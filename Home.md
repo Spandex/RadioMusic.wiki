@@ -15,4 +15,6 @@
 ##Background
 1. [[John Cage, Stockhausen and music from radio|Compositions-based-on-radio-broadcasts]]
 
+![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/cage.jpg)
 
+John Cage performing Variations VII in 1966 (from the [http://www.fondation-langlois.org/html/e/page.php?NumPage=611](Langlois Foundation)) 
