@@ -4,6 +4,8 @@
 - It's still easy to reprogram the Teensy when the module is complete, but it requires modular power as well as the USB cable, which can be fiddly.  
 
 ###How to install the Firmware  
+![](https://www.pjrc.com/teensy/mac_screenshot.png)
+![](https://www.pjrc.com/teensy/linux_screenshot.png)
 
 1. Download the [Teensy Loader for OSX / Linux / Windows](https://www.pjrc.com/teensy/loader.html)
 1. Install and follow the instructions for your version 
