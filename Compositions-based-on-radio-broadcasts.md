@@ -24,6 +24,19 @@ I was doing it.
 The first performance had almost no sound in it. Two friends of mine at the time, Henry Cowell and Virgil Thomson, both attributed the absence of sound to the fact that it was late at night—it was nearly midnight. However, I knew that the piece was essentially quiet through the use of chance operations and that there was very little sound in it, even in broad daylight, so to speak. The volume levels would always be very low.  
 *What about your other works for radio at that time.*  
 Radio Music [1956] and Speech [1955] “for five radios and newsreader. They’re slightly different, but the radio piece was written more or less to please the people who were disturbed over the Imaginary Landscape No. 4 because it was so quiet. I forget what I did, but it can be played so as to be loud  
+"Your catalogue of twenty years ago says that in Radio Music "durations of tunings are free,but each is to be expressed by maximum amplitude." (The conversation continues in [John Cage and Richard Kostelanetz: A Conversation about Radio](http://www.jstor.org/stable/948120)  
+It does? Well then it's obvious that that's what it was. If people wanted radios to be loud, that was the piece to play.
+"How did your writing these pieces change your attitude to radio, at least in your persona life?"
+JC: It made it possible for me to listen to radio with great interest, no matter what it was doing.
+"And what did you listen to then?"
+Anything that I happened to hear. I didn't myself turn on a radio to listen to it; but when I was going through the streets or when a neighbour was playing the radio, and so forth, I listened as though I were listening to a musical instrument. 
+"Did radio become a favourite musical instrument?" 
+Almost as favoured by me as the sounds of traffic.
+
+
+
+
+
 
 ##John Cage & Don Buchla
 "Well, [David] Tudor was one of my first customers. Cage and Tudor visited me at my studio in Berkeley and I remember that occasion. My studio at that time was ten feet wide and I worked out on the sidewalk. It was so crowded in there we hauled the workbench out on the sidewalk on good days and set up my oscilloscope and worked out there.   Cage came by and for voltage control I had hooked up my keyboard to an FM module that I'd built, a little module that was an FM receiver and I could play stations on it because I had one of the first varactor tuned FMs. Cage, as you can imagine was, just enormously interested in the fact that I could tune each key to a station and then proceeded to play the radio. I had already met Cage while putting together some of his pieces that involved perhaps multiple radios, phonographs and so on"  
