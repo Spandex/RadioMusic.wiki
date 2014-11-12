@@ -1,0 +1,4 @@
+- Home 
+- Build instructions 
+    - Prepare the Teensy 
+    - Populate the PCB
