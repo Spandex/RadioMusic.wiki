@@ -1,3 +1,17 @@
+##Software 
+- It's easiest to burn the firmware before you do anything else
+- Out of the box, the Teensy can be powered over USB, but later we'll disable USB power before installing it in the module. 
+- It's still easy to reprogram the Teensy when the module is complete, but it requires modular power as well as the USB cable, which can be fiddly.  
+
+###How to install the Firmware  
+
+1. Download the [Teensy Loader for OSX / Linux / Windows](https://www.pjrc.com/teensy/loader.html)
+1. Install and follow the instructions for your version 
+1. Test that Loader system is working by installing the fast and slow Blink demo files on your Teensy and seeing the LED flashing
+1. If you have any trouble, check the [Teensy Troubleshooting](https://www.pjrc.com/teensy/troubleshoot.html) page. Make sure you have a proper USB cable, not a cheapo charging-only cable. Kindle cables work well! 
+1. If all is well, download and install [Radio Music Firmware Alpha 1 Hex File](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/hex%20files/alpha1/RadioMusic.cpp.hex)
+
+
 ##Hardware  
 - The Teensy3.1 is a tiny board that normally comes without any pins
 - There are a couple of things to do before installing it on the module
@@ -13,6 +27,8 @@
 ###Adding the pins 
 - This module requires the Teensy to have 29 pins attached  
 - These go down both sides, with one extra pin in A14/DAC (so the sound can get out!) 
+- If your module came with pins around all three sides, that's fine. 
+- The SMT pads on the bottom of the Teensy are not used in this project 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/21.jpg)  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/23.jpg)  
 - If you have a spare breadboard, you can use it to hold the pins and the Teensy while soldering 
@@ -20,6 +36,3 @@
 - You can also use [stackable headers](https://www.sparkfun.com/products/10007) in these pins. This would make it possible to use the headers as an expansion port for the module, but makes the overall module a little deeper. 
 
 
-
-##Software 
-- Before doing anything else, follow the [instructions on the Teensy site](http://www.pjrc.com/teensy/tutorial.html) to install the Teensy loader and the Arduino software. 
