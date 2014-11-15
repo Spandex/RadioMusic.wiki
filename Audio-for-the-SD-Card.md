@@ -1,0 +1,79 @@
+##0 Broadcast Radio 
+ALGERIA.RAW  
+ARCHERS.RAW  
+ARGENTIN.RAW  
+BAMOKO.RAW  
+JAMAICA.RAW  
+JAMAICA2.RAW  
+JAPAN.RAW  
+HONGKONG.RAW  
+LUANDA.RAW  
+MOSCOW.RAW  
+PERSIAN.RAW  
+PERSIAN2.RAW    |   
+UKLOCAL.RAW     | Snippets of UK Local radio '80s, '90s, '00s  
+ICELAND.RAW 
+SUPREME.RAW | Worlds Famous Supreme Team Show 
+PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004
+KOREA.RAW  
+NKOREA.RAW  
+
+##1 Weird Speech & Radio  
+30SRADIO.RAW | A selection of 1930s radio broadcasts   
+50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik  
+ALIEN.RAW
+HYPNO.RAW | 1970s self-hypnosis cassette. 
+INFOWARS.RAW
+LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier
+SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection 
+UFO.RAW 
+BECKETT.RAW  
+FULLER.RAW | Buckminster Fuller reading 'Critical Path'  
+
+##2 Robotic and Scientific Speech 
+AMARILLO.RAW | Automatic weather transmission  
+APOLLO.RAW | Speech from the Apollo 11 mission   
+HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', James Joyce and 'White Lines' 
+UVB76.RAW | Russian Numbers Station 
+NUMBER1.raw  | Numbers stations from the Conet Project  
+NUMBER2.raw  | Numbers stations from the Conet Project  
+NUMBER3.raw  | Numbers stations from the Conet Project  
+NUMBER4.raw  | Numbers stations from the Conet Project  
+NUMBER5.raw  | Numbers stations from the Conet Project  
+NUMBER6.raw  | Numbers stations from the Conet Project  
+NUMBER7.raw  | Numbers stations from the Conet Project  
+NUMBER8.raw  | Numbers stations from the Conet Project  
+NUMBER9.raw  | Numbers stations from the Conet Project  
+NUMBER10.raw  | Numbers stations from the Conet Project  
+LAPD.RAW | Police scanner recording from LA  
+
+##3 Ambient sounds 
+BIRDSONG.RAW   
+CRACKLE.RAW | Vinyl crackles 
+A_CITY.RAW | Sounds of the city   
+B_CNTRY.RAW | Sounds of the countryside    
+
+##4 Melodic and drone sounds
+ANTHEMS.RAW | A selection of national anthems performed by the US Navy band   
+CARDEWGL.RAW | Cornelius Cardew's The Great Learning Paragraph 7  
+CCCLASSIC.RAW | CC Licensed classical recordings   
+CHOIRS.RAW | CC Licensed choir and organ recordings   
+LOMAX.RAW | Alan Lomax field recordings  
+MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer  
+QURAN.RAW  
+
+##5 Avant-Garde Music 
+CAGEVARS.RAW | John Cage, Variations II  
+TREATISE.RAW | Cornelius Cardew, Treatise  
+
+##6 Avant-Garde Poetry  
+
+##7 Drum Loops  
+BREAK1.RAW  
+BREAK2.RAW  
+BREAK3.RAW  
+##8 Test Files 
+SILENCE2.raw  | Silence   
+TONE1.raw     |  440hz   
+TONE2.raw     |  40hz   
+TONE3.raw     |  4,000hz   
