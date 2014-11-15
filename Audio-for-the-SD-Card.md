@@ -33,8 +33,8 @@ FULLER.RAW | Buckminster Fuller reading 'Critical Path'
 ##0100 Robotic and Scientific Speech 
 AMARILLO.RAW | Automatic weather transmission  
 APOLLO.RAW | Speech from the Apollo 11 mission   
-HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', James Joyce and 'White Lines' 
-UVB76.RAW | Russian Numbers Station 
+HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', James Joyce and 'White Lines'  
+UVB76.RAW | Russian Numbers Station  
 NUMBER1.raw  | Numbers stations from the Conet Project  
 NUMBER2.raw  | Numbers stations from the Conet Project  
 NUMBER3.raw  | Numbers stations from the Conet Project  
