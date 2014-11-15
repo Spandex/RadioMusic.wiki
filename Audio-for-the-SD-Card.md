@@ -49,8 +49,8 @@ LAPD.RAW | Police scanner recording from LA
 
 ##3 Ambient sounds 
 BIRDSONG.RAW   
-CRACKLE.RAW | Vinyl crackles 
-A_CITY.RAW | Sounds of the city   
+CRACKLE.RAW | Vinyl crackles  
+A_CITY.RAW | Sounds of the city     
 B_CNTRY.RAW | Sounds of the countryside    
 
 ##4 Melodic and drone sounds
@@ -61,12 +61,15 @@ CHOIRS.RAW | CC Licensed choir and organ recordings
 LOMAX.RAW | Alan Lomax field recordings  
 MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer  
 QURAN.RAW  
+GDEAD.RAW | The Greatful Dead tuning their instruments, 1977 (excerpt)  
 
 ##5 Avant-Garde Music 
 CAGEVARS.RAW | John Cage, Variations II  
 TREATISE.RAW | Cornelius Cardew, Treatise  
 
 ##6 Avant-Garde Poetry  
+FLATUS.RAW | Italian Flatus Vocal Trio  
+ABRAMO.RAW | Marina Abramoviç - Bioguarde, Ulay  
 
 ##7 Drum Loops  
 BREAK1.RAW  
