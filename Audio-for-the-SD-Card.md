@@ -21,14 +21,14 @@ NKOREA.RAW
 ##1000 Weird Speech & Radio  
 30SRADIO.RAW | A selection of 1930s radio broadcasts   
 50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik  
-ALIEN.RAW
-HYPNO.RAW | 1970s self-hypnosis cassette. 
-INFOWARS.RAW
-LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier
-SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection 
-UFO.RAW 
-BECKETT.RAW  
-FULLER.RAW | Buckminster Fuller reading 'Critical Path'  
+ALIEN.RAW  
+HYPNO.RAW | 1970s self-hypnosis cassette.  
+INFOWARS.RAW  
+LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier  
+SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection   
+UFO.RAW   
+BECKETT.RAW    
+FULLER.RAW | Buckminster Fuller reading 'Critical Path'    
 
 ##0100 Robotic and Scientific Speech 
 AMARILLO.RAW | Automatic weather transmission  
