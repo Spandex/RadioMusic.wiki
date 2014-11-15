@@ -1,4 +1,4 @@
-##0 Broadcast Radio 
+##0000 Broadcast Radio 
 ALGERIA.RAW  
 ARCHERS.RAW  
 ARGENTIN.RAW  
@@ -18,7 +18,7 @@ PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004
 KOREA.RAW  
 NKOREA.RAW  
 
-##1 Weird Speech & Radio  
+##1000 Weird Speech & Radio  
 30SRADIO.RAW | A selection of 1930s radio broadcasts   
 50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik  
 ALIEN.RAW
@@ -30,7 +30,7 @@ UFO.RAW
 BECKETT.RAW  
 FULLER.RAW | Buckminster Fuller reading 'Critical Path'  
 
-##2 Robotic and Scientific Speech 
+##0100 Robotic and Scientific Speech 
 AMARILLO.RAW | Automatic weather transmission  
 APOLLO.RAW | Speech from the Apollo 11 mission   
 HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', James Joyce and 'White Lines' 
@@ -47,13 +47,13 @@ NUMBER9.raw  | Numbers stations from the Conet Project
 NUMBER10.raw  | Numbers stations from the Conet Project  
 LAPD.RAW | Police scanner recording from LA  
 
-##3 Ambient sounds 
+##1100 Ambient sounds 
 BIRDSONG.RAW   
 CRACKLE.RAW | Vinyl crackles  
 A_CITY.RAW | Sounds of the city     
 B_CNTRY.RAW | Sounds of the countryside    
 
-##4 Melodic and drone sounds
+##0010 Melodic and drone sounds
 ANTHEMS.RAW | A selection of national anthems performed by the US Navy band   
 CARDEWGL.RAW | Cornelius Cardew's The Great Learning Paragraph 7  
 CCCLASSIC.RAW | CC Licensed classical recordings   
@@ -63,19 +63,20 @@ MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High
 QURAN.RAW  
 GDEAD.RAW | The Greatful Dead tuning their instruments, 1977 (excerpt)  
 
-##5 Avant-Garde Music 
+##1010 Avant-Garde Music 
 CAGEVARS.RAW | John Cage, Variations II  
 TREATISE.RAW | Cornelius Cardew, Treatise  
 
-##6 Avant-Garde Poetry  
+##1110 Avant-Garde Poetry  
 FLATUS.RAW | Italian Flatus Vocal Trio  
 ABRAMO.RAW | Marina Abramoviç - Bioguarde, Ulay  
 
-##7 Drum Loops  
+##0001 Drum Loops  
 BREAK1.RAW  
 BREAK2.RAW  
 BREAK3.RAW  
-##8 Test Files 
+
+##1001 Test Files 
 SILENCE2.raw  | Silence   
 TONE1.raw     |  440hz   
 TONE2.raw     |  40hz   
