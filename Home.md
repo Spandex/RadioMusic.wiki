@@ -8,6 +8,7 @@
 1. [[Testing and calibration|Testing-and-calibrating-the-Radio-Music-module]]
 
 ##Using the module 
+1. [[Sound Library|Audio-for-the-SD-Card]]
 
 ##Hacking and expanding the module 
 1. [[Reprogramming the module|Reprogramming-the-module]]  
