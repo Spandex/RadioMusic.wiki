@@ -47,11 +47,20 @@ NUMBER9.raw  | Numbers stations from the Conet Project
 NUMBER10.raw  | Numbers stations from the Conet Project  
 LAPD.RAW | Police scanner recording from LA  
 
-##3 &#9679;&#9679;&#9675;&#9675; Ambient sounds 
+##3 &#9679;&#9679;&#9675;&#9675; Ambient sounds & Field Recording 
 BIRDSONG.RAW   
 CRACKLE.RAW | Vinyl crackles  
 A_CITY.RAW | Sounds of the city     
-B_CNTRY.RAW | Sounds of the countryside    
+B_CNTRY.RAW | Sounds of the countryside  
+BERLINFR.RAW | Various Berlin urban field recordings  
+BRICK.RAW | Market Traders on Brick Lane ([The London Sound Survey](https://soundcloud.com/london-sound-survey/brick-lane-market-traders-cries))  
+TOWER.RAW | Tower Bridge being raised, recorded inside the Bascule chamber ([The London Sound Survey](https://soundcloud.com/london-sound-survey/raising-of-tower-bridge))  
+MINDGAP.RAW | London Underground announcements ([The London Sound Survey](https://soundcloud.com/london-sound-survey/mind-the-gap-tube-announcement))  
+OCCUPY.RAW | Occupy NY protests, 5 Oct 2011 ([Lazyeight](https://soundcloud.com/lazyeight/occupy-wall-street-march-on))  
+LADDER.RAW | Jacob's Ladder Arc generator ([Richard Devine](https://soundcloud.com/richarddevine/mult-channel-field-recording))  
+
+
+  
 
 ##4 &#9675;&#9675;&#9679;&#9675; Melodic and drone sounds
 ANTHEMS.RAW | A selection of national anthems performed by the US Navy band   
