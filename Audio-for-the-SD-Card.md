@@ -78,19 +78,24 @@ CHIMES.RAW | Wind Chimes
 ##5 &#9679;&#9675;&#9679;&#9675; Avant-Garde Music 
 CAGEVARS.RAW | John Cage, Variations II  
 TREATISE.RAW | Cornelius Cardew, Treatise  
+FELDMAN2.RAW | Morton Feldman: King of Denmark (performed by Max Neuhaus) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
+
 
 ##6 &#9679;&#9679;&#9679;&#9675; Avant-Garde Songs and Poetry  
 FLATUS.RAW | Italian Flatus Vocal Trio  
 ABRAMO.RAW | Marina Abramoviç - Bioguarde, Ulay  
 MONK.RAW | Meredith Monk, Rally (Source: [UbuWeb](http://www.ubu.com/sound/monk.html))  
 FELDMAN.RAW | Morton Feldman: Three Voices (For Joan La Barbara) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
-FELDMAN2.RAW | Morton Feldman: King of Denmark (performed by Max Neuhaus) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
 LABRA.RAW | Joan La Barbara: selections from 73 Poems (Source: [UbuWeb](http://www.ubu.com/sound/lab.html))  
 
 ##7 &#9675;&#9675;&#9675;&#9679; Drum Loops  
 BREAK1.RAW  
 BREAK2.RAW  
 BREAK3.RAW  
+BREAK4.RAW  
+BREAK5.RAW  
+BREAK6.RAW  
+BREAK7.RAW
 
 ##8 &#9679;&#9675;&#9675;&#9679; Test Files 
 SILENCE2.raw  | Silence   
