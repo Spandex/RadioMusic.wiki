@@ -28,7 +28,9 @@ LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier
 SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection   
 UFO.RAW   
 BECKETT.RAW    
-FULLER.RAW | Buckminster Fuller reading 'Critical Path'    
+FULLER.RAW | Buckminster Fuller reading 'Critical Path'  
+BUKOWSKI.RAW | A selection of poems read by Charles Bukowski (Source [UbuWeb](http://www.ubu.com/sound/bukowski.html))  
+
 
 ##2 &#9675;&#9679;&#9675;&#9675; Robotic and Scientific Speech 
 AMARILLO.RAW | Automatic weather transmission  
@@ -77,9 +79,13 @@ CHIMES.RAW | Wind Chimes
 CAGEVARS.RAW | John Cage, Variations II  
 TREATISE.RAW | Cornelius Cardew, Treatise  
 
-##6 &#9679;&#9679;&#9679;&#9675; Avant-Garde Poetry  
+##6 &#9679;&#9679;&#9679;&#9675; Avant-Garde Songs and Poetry  
 FLATUS.RAW | Italian Flatus Vocal Trio  
 ABRAMO.RAW | Marina Abramoviç - Bioguarde, Ulay  
+MONK.RAW | Meredith Monk, Rally (Source: [UbuWeb](http://www.ubu.com/sound/monk.html))  
+FELDMAN.RAW | Morton Feldman: Three Voices (For Joan La Barbara) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
+FELDMAN2.RAW | Morton Feldman: King of Denmark (performed by Max Neuhaus) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
+LABRA.RAW | Joan La Barbara: selections from 73 Poems (Source: [UbuWeb](http://www.ubu.com/sound/lab.html))  
 
 ##7 &#9675;&#9675;&#9675;&#9679; Drum Loops  
 BREAK1.RAW  
