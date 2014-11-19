@@ -1,4 +1,5 @@
 ##0 &#9675;&#9675;&#9675;&#9675; Broadcast Radio 
+A selection of 30 minute recordings, mainly taken from Internet Radio streams, October 2014.  
 ALGERIA.RAW  
 ARCHERS.RAW  
 ARGENTIN.RAW  
@@ -102,3 +103,9 @@ SILENCE2.raw  | Silence
 TONE1.raw     |  440hz   
 TONE2.raw     |  40hz   
 TONE3.raw     |  4,000hz   
+
+##9 &#9675;&#9679;&#9675;&#9679; Music From Earth    
+This folder includes the musical recordings on the the [Voyager Golden Record](http://voyager.jpl.nasa.gov/spacecraft/goldenrec.html), the 12" gold-plated copper disks placed on board the Voyager interstellar probes launched in 1977. In 2012, the disk on board Voyager 1 left the solar system, 18bn kms from the Sun. The musical selections were made by a committee chaired by Carl Sagan, and include a court gamelan from Java, Chuck Berry, Stravinsky's 'Rite of Spring' and three pieces by Bach. [Full details](http://voyager.jpl.nasa.gov/spacecraft/music.html) [Source: Archive.org](https://archive.org/details/Voyager1)  
+
+##10 &#9679;&#9679;&#9675;&#9679; Sounds From Earth  
+This folder includes the speech and sound recordings on the Golden Record, including animal noises, morse code, a jet fighter taking off, greetings in 55 languages and [Laurie Spiegel's Harmonices Mundi](http://www.spin.com/articles/laurie-spiegel-harmonices-mundi-voyager-golden-record/).  [Full details and source: Nasa.gov](http://voyager.jpl.nasa.gov/spacecraft/sounds.html)   
