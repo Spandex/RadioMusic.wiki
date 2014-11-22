@@ -41,7 +41,7 @@ BUKOWSKI.RAW | A selection of poems read by Charles Bukowski (Source [UbuWeb](ht
 
 
 ##2 &#9675;&#9679;&#9675;&#9675; Robotic and Scientific Speech 
-AMARILLO.RAW | Automatic weather transmission  
+AMARILLO.RAW | NOAA Automatic Weather broadcasts, Amarillo. (Source: [Weather Underground](http://www.wunderground.com/wxradio/))   
 APOLLO.RAW | Speech from the Apollo 11 mission (Source: [archive.org/NASA](https://archive.org/details/NasaAudioHighlightReels)  
 HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', Molly Bloom's Soliloquy and 'White Lines' (Source: Generated using OSX text to speech)  
 UVB76.RAW | Russian Numbers Station  
