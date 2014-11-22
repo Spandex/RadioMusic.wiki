@@ -1,3 +1,10 @@
+- Treat this content as if it were off-the-air radio. 
+- Most, but not all of this material is public domain or creative commons licensed. Where possible, I have tried to find material with CC-BY or more liberal licenses. Check the 'Source' links for details.   
+- **Before publishing or selling anything using this material, read about and understand Fair Use laws in your country.**  
+- Much of this material is recorded off-air from internet radio stations in languages I don’t speak - my apologies if any material is offensive or boring or strange.  
+
+
+
 ##0 &#9675;&#9675;&#9675;&#9675; Broadcast Radio 
 A selection of 30 minute recordings, mainly taken from Internet Radio streams, October 2014.  
 ALGERIA.RAW  
