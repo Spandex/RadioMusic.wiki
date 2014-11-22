@@ -12,10 +12,10 @@ LUANDA.RAW
 MOSCOW.RAW  
 PERSIAN.RAW  
 PERSIAN2.RAW     
-UKLOCAL.RAW     | Snippets of UK Local radio '80s, '90s, '00s  
+UKLOCAL.RAW     | Snippets of UK Local radio '80s, '90s, '00s. (Source: [Aircheck Downloads](http://aircheckdownloads.com/uka-z.htm))  
 ICELAND.RAW  
 SUPREME.RAW | Worlds Famous Supreme Team Show  
-PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004
+PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004 (Source: [Soundcloud](https://soundcloud.com/keeping_it-peel/home-truths-9th-oct-2004))   
 KOREA.RAW  
 NKOREA.RAW  
 
@@ -25,7 +25,7 @@ NKOREA.RAW
 ALIEN.RAW  
 HYPNO.RAW | 1970s self-hypnosis cassette.  
 INFOWARS.RAW  
-LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier  
+LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier (Source: [UbuWeb](http://www.ubu.com/sound/lucier.html))   
 SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection   
 UFO.RAW   
 BECKETT.RAW    
@@ -35,8 +35,8 @@ BUKOWSKI.RAW | A selection of poems read by Charles Bukowski (Source [UbuWeb](ht
 
 ##2 &#9675;&#9679;&#9675;&#9675; Robotic and Scientific Speech 
 AMARILLO.RAW | Automatic weather transmission  
-APOLLO.RAW | Speech from the Apollo 11 mission   
-HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', Molly Bloom's Soliloquy and 'White Lines'  
+APOLLO.RAW | Speech from the Apollo 11 mission (Source: [archive.org/NASA](https://archive.org/details/NasaAudioHighlightReels)  
+HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', Molly Bloom's Soliloquy and 'White Lines' (Source: Generated using OSX text to speech)  
 UVB76.RAW | Russian Numbers Station  
 NUMBER1.raw  | Numbers stations from the Conet Project  
 NUMBER2.raw  | Numbers stations from the Conet Project  
@@ -69,8 +69,8 @@ LADDER.RAW | Jacob's Ladder Arc generator ([Richard Devine](https://soundcloud.c
 ANTHEMS.RAW | A selection of national anthems performed by the US Navy band   
 CARDEWGL.RAW | Cornelius Cardew's The Great Learning Paragraph 7  
 CCCLASSIC.RAW | CC Licensed classical recordings   
-CHOIRS.RAW | CC Licensed choir and organ recordings   
-LOMAX.RAW | Alan Lomax field recordings  
+CHOIRS.RAW | CC Licensed choir and organ recordings (Sources: [Jpianoguy, Soundcloud](https://soundcloud.com/jpianoguy/post-communion-improvisation), [Paul Hertz, Soundcloud](https://soundcloud.com/paul-hertz/fourteen-minutes-or-so), [Ddohler, Soundcloud](https://soundcloud.com/ddohler/georgian-church), [Smileyguy 1, Soundcloud](https://soundcloud.com/smileyguy-1/sounds-from-sunday-morning-6))  
+LOMAX.RAW | Selections from John & Ruby Lomax's 1939 recording trip to the Southern USA (Source: [Library of Congress](http://memory.loc.gov/cgi-bin/query/S?ammem/lomaxbib:@field(DOCID(@range(l1+l4)))))  
 MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer  
 QURAN.RAW  
 GDEAD.RAW | The Greatful Dead tuning their instruments, 1977 (excerpt)  
