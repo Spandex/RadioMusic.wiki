@@ -35,8 +35,8 @@ INFOWARS.RAW
 LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier (Source: [UbuWeb](http://www.ubu.com/sound/lucier.html))   
 SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection (Source: [archive.org](https://archive.org/details/GoodbyeBabylonDisk6), [Dust to Digital](http://www.dust-digital.com/goodbye-babylon/))  
 UFO.RAW   
-BECKETT.RAW    
-FULLER.RAW | Buckminster Fuller reading 'Critical Path'  
+BECKETT.RAW | Samuel Beckett read by Jack MacGrowan (Source: [UbuWeb](http://www.ubu.com/sound/beckett_macgowran.html))     
+FULLER.RAW | Buckminster Fuller reading 'Critical Path' (Source: [UbuWeb](http://www.ubu.com/sound/fuller.html))   
 BUKOWSKI.RAW | A selection of poems read by Charles Bukowski (Source [UbuWeb](http://www.ubu.com/sound/bukowski.html))  
 
 
@@ -45,16 +45,7 @@ AMARILLO.RAW | Automatic weather transmission
 APOLLO.RAW | Speech from the Apollo 11 mission (Source: [archive.org/NASA](https://archive.org/details/NasaAudioHighlightReels)  
 HAWKING.RAW | Various text-to-speech tests, including 'I am Sitting in a Room', Molly Bloom's Soliloquy and 'White Lines' (Source: Generated using OSX text to speech)  
 UVB76.RAW | Russian Numbers Station  
-NUMBER1.raw  | Numbers stations from the Conet Project  
-NUMBER2.raw  | Numbers stations from the Conet Project  
-NUMBER3.raw  | Numbers stations from the Conet Project  
-NUMBER4.raw  | Numbers stations from the Conet Project  
-NUMBER5.raw  | Numbers stations from the Conet Project  
-NUMBER6.raw  | Numbers stations from the Conet Project  
-NUMBER7.raw  | Numbers stations from the Conet Project  
-NUMBER8.raw  | Numbers stations from the Conet Project  
-NUMBER9.raw  | Numbers stations from the Conet Project  
-NUMBER10.raw  | Numbers stations from the Conet Project  
+NUMBER1.RAW to NUMBER10.RAW  | Numbers stations from the Conet Project (Source: [archive.org](https://archive.org/details/ird059), [Irdial Discs](http://www.irdial.com/conet.htm))  
 LAPD.RAW | Police scanner recording from LA  
 
 ##3 &#9679;&#9679;&#9675;&#9675; Ambient sounds & Field Recording 
@@ -62,7 +53,7 @@ BIRDSONG.RAW | Birdsong in a Kent Garden, 9 May 2011 (Source: [archive.org](http
 CRACKLE.RAW | Vinyl crackles from Chia's Vinyl Sample Pack (Source:  [Chia](http://www.reddit.com/r/edmproduction/comments/2926td/37_free_vinyl_crackle_samples_i_made_for_you_guys/))  
 A_CITY.RAW | Sounds of the city (Source: Compiled by TW)      
 B_CNTRY.RAW | Sounds of the countryside (Source: Compiled by TW)  
-BERLINFR.RAW | Various Berlin urban field recordings  
+BERLINFR.RAW | Various Berlin urban field recordings ([Field Recording](https://soundcloud.com/field-recording/brunnenstrasse-berlin-shop))  
 BRICK.RAW | Market Traders on Brick Lane ([The London Sound Survey](https://soundcloud.com/london-sound-survey/brick-lane-market-traders-cries))  
 TOWER.RAW | Tower Bridge being raised, recorded inside the Bascule chamber ([The London Sound Survey](https://soundcloud.com/london-sound-survey/raising-of-tower-bridge))  
 MINDGAP.RAW | London Underground announcements ([The London Sound Survey](https://soundcloud.com/london-sound-survey/mind-the-gap-tube-announcement))  
@@ -81,7 +72,7 @@ LOMAX.RAW | Selections from John & Ruby Lomax's 1939 recording trip to the South
 MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer (Source: [Roots and Traces](http://spurensicherung.blogspot.co.uk/2011/09/la-monte-young-second-dream-of-high.html))  
 QURAN.RAW  
 GDEAD.RAW | The Greatful Dead tuning their instruments, 1977 (excerpt) (Source: [archive.org](https://archive.org/details/gd1977-12-31_505))   
-CHIMES.RAW | Wind Chimes  
+CHIMES.RAW | Wind Chimes (Source: [Standing Wave](https://soundcloud.com/standingwave/ and https://soundcloud.com/mahalik)  
 
 ##5 &#9679;&#9675;&#9679;&#9675; Avant-Garde Music 
 CAGEVARS.RAW | John Cage, Variations II (Source: [Avant Garde Project, UbuWeb](https://archive.org/details/JohnCageagp18))    
