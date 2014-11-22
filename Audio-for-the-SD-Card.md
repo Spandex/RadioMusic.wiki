@@ -14,7 +14,7 @@ PERSIAN.RAW
 PERSIAN2.RAW     
 UKLOCAL.RAW     | Snippets of UK Local radio '80s, '90s, '00s. (Source: [Aircheck Downloads](http://aircheckdownloads.com/uka-z.htm))  
 ICELAND.RAW  
-SUPREME.RAW | Worlds Famous Supreme Team Show  
+SUPREME.RAW | Worlds Famous Supreme Team Show (Source: [Old School Hiphop Tapes](http://old-school-hiphop-tapes.blogspot.co.uk/))  
 PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004 (Source: [Soundcloud](https://soundcloud.com/keeping_it-peel/home-truths-9th-oct-2004))   
 KOREA.RAW  
 NKOREA.RAW  
@@ -68,10 +68,10 @@ LADDER.RAW | Jacob's Ladder Arc generator ([Richard Devine](https://soundcloud.c
 ##4 &#9675;&#9675;&#9679;&#9675; Melodic and drone sounds
 ANTHEMS.RAW | A selection of national anthems performed by the US Navy band   
 CARDEWGL.RAW | Cornelius Cardew's The Great Learning Paragraph 7  
-CCCLASSIC.RAW | CC Licensed classical recordings   
+CCCLASSIC.RAW | CC Licensed classical recordings (Source: [Second Fiddle, Soundcloud](https://soundcloud.com/secondfiddle/))     
 CHOIRS.RAW | CC Licensed choir and organ recordings (Soundcloud sources: [Jpianoguy](https://soundcloud.com/jpianoguy/post-communion-improvisation), [Paul Hertz](https://soundcloud.com/paul-hertz/fourteen-minutes-or-so), [Ddohler](https://soundcloud.com/ddohler/georgian-church), [Smileyguy 1](https://soundcloud.com/smileyguy-1/sounds-from-sunday-morning-6))  
 LOMAX.RAW | Selections from John & Ruby Lomax's 1939 recording trip to the Southern USA (Source: [Library of Congress](http://memory.loc.gov/cgi-bin/query/S?ammem/lomaxbib:@field(DOCID(@range(l1+l4)))))  
-MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer  
+MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer (Source: [Roots and Traces](http://spurensicherung.blogspot.co.uk/2011/09/la-monte-young-second-dream-of-high.html))  
 QURAN.RAW  
 GDEAD.RAW | The Greatful Dead tuning their instruments, 1977 (excerpt)  
 CHIMES.RAW | Wind Chimes  
