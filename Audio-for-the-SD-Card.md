@@ -20,13 +20,13 @@ KOREA.RAW
 NKOREA.RAW  
 
 ##1 &#9679;&#9675;&#9675;&#9675; Weird Speech & Radio  
-30SRADIO.RAW | A selection of 1930s radio broadcasts   
-50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik  
+30SRADIO.RAW | A selection of 1930s radio broadcasts, including Harry Houdini's last seance (Source: [archive.org](https://archive.org/details/1930-1937RadioNews))   
+50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik (Source: [archive.org](https://archive.org/details/1950-1959RadioNews))  
 ALIEN.RAW  
 HYPNO.RAW | 1970s self-hypnosis cassette.  
 INFOWARS.RAW  
 LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier (Source: [UbuWeb](http://www.ubu.com/sound/lucier.html))   
-SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection   
+SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection (Source: [archive.org](https://archive.org/details/GoodbyeBabylonDisk6), [Dust to Digital](http://www.dust-digital.com/goodbye-babylon/))  
 UFO.RAW   
 BECKETT.RAW    
 FULLER.RAW | Buckminster Fuller reading 'Critical Path'  
