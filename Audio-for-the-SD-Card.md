@@ -27,7 +27,7 @@ PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004 (Source: [So
 KOREA.RAW | South Korean radio     
 NKOREA.RAW | Radio Pyongyang from August 3rd, 1994 just a few weeks after the death of Kim Il Sung (Source: [PCJ Media](http://www.pcjmedia.com/archives))  
 
-##1 &#9679;&#9675;&#9675;&#9675; Weird Speech & Radio  
+##1 &#9679;&#9675;&#9675;&#9675; Unusual Speech & Radio  
 30SRADIO.RAW | A selection of 1930s radio broadcasts, including Harry Houdini's last seance (Source: [archive.org](https://archive.org/details/1930-1937RadioNews))   
 50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik (Source: [archive.org](https://archive.org/details/1950-1959RadioNews))  
 ALIEN.RAW | Art Bell Alien interview
@@ -39,7 +39,8 @@ UFO.RAW | Edward R. Murrow's special report on Flying Saucers from 1949 (Source:
 BECKETT.RAW | Samuel Beckett read by Jack MacGrowan (Source: [UbuWeb](http://www.ubu.com/sound/beckett_macgowran.html))     
 FULLER.RAW | Buckminster Fuller reading 'Critical Path' (Source: [UbuWeb](http://www.ubu.com/sound/fuller.html))   
 BUKOWSKI.RAW | A selection of poems read by Charles Bukowski (Source [UbuWeb](http://www.ubu.com/sound/bukowski.html))  
-
+CAGEDIR.RAW | Extracts from John Cage's Diary How To Improve The World (You Will Only Make Matters Worse) (Source: [UbuWeb](http://ubu.com/sound/cage_diary.html))  
+ORSON.RAW | Extract from Orson Welles' 1938 War of The Worlds (Source [archive.org](https://archive.org/details/OrsonWellesMrBruns))  
 
 ##2 &#9675;&#9679;&#9675;&#9675; Robotic and Scientific Speech 
 AMARILLO.RAW | NOAA Automatic Weather broadcasts, Amarillo. (Source: [Weather Underground](http://www.wunderground.com/wxradio/))   
