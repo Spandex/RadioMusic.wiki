@@ -69,7 +69,7 @@ LADDER.RAW | Jacob's Ladder Arc generator ([Richard Devine](https://soundcloud.c
 ANTHEMS.RAW | A selection of national anthems performed by the US Navy band   
 CARDEWGL.RAW | Cornelius Cardew's The Great Learning Paragraph 7  
 CCCLASSIC.RAW | CC Licensed classical recordings   
-CHOIRS.RAW | CC Licensed choir and organ recordings (Sources: [Jpianoguy, Soundcloud](https://soundcloud.com/jpianoguy/post-communion-improvisation), [Paul Hertz, Soundcloud](https://soundcloud.com/paul-hertz/fourteen-minutes-or-so), [Ddohler, Soundcloud](https://soundcloud.com/ddohler/georgian-church), [Smileyguy 1, Soundcloud](https://soundcloud.com/smileyguy-1/sounds-from-sunday-morning-6))  
+CHOIRS.RAW | CC Licensed choir and organ recordings (Soundcloud sources: [Jpianoguy](https://soundcloud.com/jpianoguy/post-communion-improvisation), [Paul Hertz](https://soundcloud.com/paul-hertz/fourteen-minutes-or-so), [Ddohler](https://soundcloud.com/ddohler/georgian-church), [Smileyguy 1](https://soundcloud.com/smileyguy-1/sounds-from-sunday-morning-6))  
 LOMAX.RAW | Selections from John & Ruby Lomax's 1939 recording trip to the Southern USA (Source: [Library of Congress](http://memory.loc.gov/cgi-bin/query/S?ammem/lomaxbib:@field(DOCID(@range(l1+l4)))))  
 MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer  
 QURAN.RAW  
