@@ -35,7 +35,7 @@ HYPNO.RAW | 1970s self-hypnosis cassette (Source: [Tape Findings](http://www.swe
 INFOWARS.RAW  
 LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier (Source: [UbuWeb](http://www.ubu.com/sound/lucier.html))   
 SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection (Source: [archive.org](https://archive.org/details/GoodbyeBabylonDisk6), [Dust to Digital](http://www.dust-digital.com/goodbye-babylon/))  
-UFO.RAW   
+UFO.RAW | Edward R. Murrow's special report on Flying Saucers from 1949 (Source: [archive.org](https://archive.org/details/1950-1959RadioNews))  
 BECKETT.RAW | Samuel Beckett read by Jack MacGrowan (Source: [UbuWeb](http://www.ubu.com/sound/beckett_macgowran.html))     
 FULLER.RAW | Buckminster Fuller reading 'Critical Path' (Source: [UbuWeb](http://www.ubu.com/sound/fuller.html))   
 BUKOWSKI.RAW | A selection of poems read by Charles Bukowski (Source [UbuWeb](http://www.ubu.com/sound/bukowski.html))  
