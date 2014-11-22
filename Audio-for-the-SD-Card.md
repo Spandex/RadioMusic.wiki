@@ -1,5 +1,5 @@
 - Treat this content as if it were off-the-air radio. 
-- i.e Just because you sampled a Taylor Swift song from the radio, it doesn't mean you have the rights to use that sample in your music.  
+- i.e If you sample a Michael Jackson song from the radio, it doesn't mean you have the rights to use that sample in your music.  
 - Some, not all, of this material is public domain or creative commons licensed. Where possible, I have tried to find material with CC-BY or more liberal licenses. Check the 'Source' links for details.   
 - **Before publishing or selling anything created using this material, read about and understand Fair Use laws in your country.**  
 - Some of this material is recorded off-air from internet radio stations in languages that I don’t speak - my apologies if any material is offensive or inappropriate. Some samples include strong language in English.  
@@ -8,29 +8,29 @@
 
 ##0 &#9675;&#9675;&#9675;&#9675; Broadcast Radio 
 A selection of 30 minute recordings, mainly taken from Internet Radio streams, October 2014.  
-ALGERIA.RAW  
-ARCHERS.RAW  
-ARGENTIN.RAW  
-BAMOKO.RAW  
-JAMAICA.RAW  
-JAMAICA2.RAW Jamaican roots station Springline Radio (Source: [archive.org](https://archive.org/details/Springline-jamaicaRadio)) 
-JAPAN.RAW  
-HONGKONG.RAW  
-LUANDA.RAW  
-MOSCOW.RAW  
-PERSIAN.RAW  
-PERSIAN2.RAW     
-UKLOCAL.RAW     | Snippets of UK Local radio '80s, '90s, '00s. (Source: [Aircheck Downloads](http://aircheckdownloads.com/uka-z.htm))  
-ICELAND.RAW  
+MAROC.RAW | Radio Mars, Casablanca ([Link](http://radiomars.ma/ar/))  
+ARCHERS.RAW | Two episodes of The Archers, Radio 4, October 2014 ([Link](http://www.bbc.co.uk/programmes/b006qpgr))   
+ARGENTIN.RAW | Cadena 3, Argentina ([Link](http://www.cadena3.com.ar/))  
+BAMOKO.RAW | Dounia 105.4 FM, Bamako, Mali     
+JAMAICA.RAW | Power 106 Kingston Jamaica   
+JAMAICA2.RAW | Jamaican roots station Springline Radio (Source: [archive.org](https://archive.org/details/Springline-jamaicaRadio)) 
+JAPAN.RAW | Onagawa Saigai 79.3, Ishinomaki, Japan  
+HONGKONG.RAW | 
+LUANDA.RAW | Radio Ecclesia, Luanda, Angola  
+MOSCOW.RAW | Echo Radio, Moscow ([Link](http://www.echo.msk.ru/))  
+IR1.RAW | Persian Pop Hits    
+IR2.RAW | Sonati Radio, Iran ([Link](http://www.sedaye-iran.com/play.php?senderid=iranian-radio-sonati))     
+UKLOCAL.RAW | Snippets of UK Local radio '80s, '90s, '00s. (Source: [Aircheck Downloads](http://aircheckdownloads.com/uka-z.htm))  
+ICELAND.RAW | RUV Ras 1 Reykjavik, Iceland ([Link](http://www.ruv.is/ras1))  
 SUPREME.RAW | Worlds Famous Supreme Team Show (Source: [Old School Hiphop Tapes](http://old-school-hiphop-tapes.blogspot.co.uk/))  
 PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004 (Source: [Soundcloud](https://soundcloud.com/keeping_it-peel/home-truths-9th-oct-2004))   
-KOREA.RAW  
+KOREA.RAW | South Korean radio     
 NKOREA.RAW | Radio Pyongyang from August 3rd, 1994 just a few weeks after the death of Kim Il Sung (Source: [PCJ Media](http://www.pcjmedia.com/archives))  
 
 ##1 &#9679;&#9675;&#9675;&#9675; Weird Speech & Radio  
 30SRADIO.RAW | A selection of 1930s radio broadcasts, including Harry Houdini's last seance (Source: [archive.org](https://archive.org/details/1930-1937RadioNews))   
 50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik (Source: [archive.org](https://archive.org/details/1950-1959RadioNews))  
-ALIEN.RAW  
+ALIEN.RAW | Art Bell Alien interview
 HYPNO.RAW | 1970s self-hypnosis cassette (Source: [Tape Findings](http://www.sweetthunder.org/tapes/weekfiftysix.html))   
 INFOWARS.RAW | Alex Jones radio show, recorded off air, October 2014  
 LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier (Source: [UbuWeb](http://www.ubu.com/sound/lucier.html))   
