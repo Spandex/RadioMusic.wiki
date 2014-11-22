@@ -5,7 +5,7 @@ ARCHERS.RAW
 ARGENTIN.RAW  
 BAMOKO.RAW  
 JAMAICA.RAW  
-JAMAICA2.RAW  
+JAMAICA2.RAW Jamaican roots station Springline Radio (Source: [archive.org](https://archive.org/details/Springline-jamaicaRadio)) 
 JAPAN.RAW  
 HONGKONG.RAW  
 LUANDA.RAW  
@@ -17,13 +17,13 @@ ICELAND.RAW
 SUPREME.RAW | Worlds Famous Supreme Team Show (Source: [Old School Hiphop Tapes](http://old-school-hiphop-tapes.blogspot.co.uk/))  
 PEELHT.RAW | John Peel's Home Truths Radio 4 show, 9th October 2004 (Source: [Soundcloud](https://soundcloud.com/keeping_it-peel/home-truths-9th-oct-2004))   
 KOREA.RAW  
-NKOREA.RAW  
+NKOREA.RAW | Radio Pyongyang from August 3rd, 1994 just a few weeks after the death of Kim Il Sung (Source: [PCJ Media](http://www.pcjmedia.com/archives))  
 
 ##1 &#9679;&#9675;&#9675;&#9675; Weird Speech & Radio  
 30SRADIO.RAW | A selection of 1930s radio broadcasts, including Harry Houdini's last seance (Source: [archive.org](https://archive.org/details/1930-1937RadioNews))   
 50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik (Source: [archive.org](https://archive.org/details/1950-1959RadioNews))  
 ALIEN.RAW  
-HYPNO.RAW | 1970s self-hypnosis cassette.  
+HYPNO.RAW | 1970s self-hypnosis cassette (Source: [Tape Findings](http://www.sweetthunder.org/tapes/weekfiftysix.html))   
 INFOWARS.RAW  
 LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier (Source: [UbuWeb](http://www.ubu.com/sound/lucier.html))   
 SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection (Source: [archive.org](https://archive.org/details/GoodbyeBabylonDisk6), [Dust to Digital](http://www.dust-digital.com/goodbye-babylon/))  
@@ -51,10 +51,10 @@ NUMBER10.raw  | Numbers stations from the Conet Project
 LAPD.RAW | Police scanner recording from LA  
 
 ##3 &#9679;&#9679;&#9675;&#9675; Ambient sounds & Field Recording 
-BIRDSONG.RAW   
-CRACKLE.RAW | Vinyl crackles  
-A_CITY.RAW | Sounds of the city     
-B_CNTRY.RAW | Sounds of the countryside  
+BIRDSONG.RAW | Birdsong in a Kent Garden, 9 May 2011 (Source: [archive.org](https://archive.org/details/BirdsongInAKentGarden))  
+CRACKLE.RAW | Vinyl crackles from Chia's Vinyl Sample Pack (Source:  [Chia](http://www.reddit.com/r/edmproduction/comments/2926td/37_free_vinyl_crackle_samples_i_made_for_you_guys/))  
+A_CITY.RAW | Sounds of the city (Source: Compiled by TW)      
+B_CNTRY.RAW | Sounds of the countryside (Source: Compiled by TW)  
 BERLINFR.RAW | Various Berlin urban field recordings  
 BRICK.RAW | Market Traders on Brick Lane ([The London Sound Survey](https://soundcloud.com/london-sound-survey/brick-lane-market-traders-cries))  
 TOWER.RAW | Tower Bridge being raised, recorded inside the Bascule chamber ([The London Sound Survey](https://soundcloud.com/london-sound-survey/raising-of-tower-bridge))  
@@ -66,18 +66,18 @@ LADDER.RAW | Jacob's Ladder Arc generator ([Richard Devine](https://soundcloud.c
   
 
 ##4 &#9675;&#9675;&#9679;&#9675; Melodic and drone sounds
-ANTHEMS.RAW | A selection of national anthems performed by the US Navy band   
-CARDEWGL.RAW | Cornelius Cardew's The Great Learning Paragraph 7  
-CCCLASSIC.RAW | CC Licensed classical recordings (Source: [Second Fiddle, Soundcloud](https://soundcloud.com/secondfiddle/))     
-CHOIRS.RAW | CC Licensed choir and organ recordings (Soundcloud sources: [Jpianoguy](https://soundcloud.com/jpianoguy/post-communion-improvisation), [Paul Hertz](https://soundcloud.com/paul-hertz/fourteen-minutes-or-so), [Ddohler](https://soundcloud.com/ddohler/georgian-church), [Smileyguy 1](https://soundcloud.com/smileyguy-1/sounds-from-sunday-morning-6))  
+ANTHEMS.RAW | A selection of national anthems performed by the US Navy band (Source: [US Navy](http://www.navyband.navy.mil/anthems/national_anthems.htm))  
+CARDEWGL.RAW | Cornelius Cardew's The Great Learning Paragraph 7 (Source: [UbuWeb](http://www.ubu.com/sound/cardew.html))  
+CCCLASSIC.RAW | Creative Commmons Licensed classical recordings (Source: [Second Fiddle, Soundcloud](https://soundcloud.com/secondfiddle/))     
+CHOIRS.RAW | Creative Commmons Licensed choir and organ recordings (Soundcloud sources: [Jpianoguy](https://soundcloud.com/jpianoguy/post-communion-improvisation), [Paul Hertz](https://soundcloud.com/paul-hertz/fourteen-minutes-or-so), [Ddohler](https://soundcloud.com/ddohler/georgian-church), [Smileyguy 1](https://soundcloud.com/smileyguy-1/sounds-from-sunday-morning-6))  
 LOMAX.RAW | Selections from John & Ruby Lomax's 1939 recording trip to the Southern USA (Source: [Library of Congress](http://memory.loc.gov/cgi-bin/query/S?ammem/lomaxbib:@field(DOCID(@range(l1+l4)))))  
 MONTE.RAW | La Monte Young - The Melodic Version of The Second Dream of The High-Tension Line Stepdown Transformer (Source: [Roots and Traces](http://spurensicherung.blogspot.co.uk/2011/09/la-monte-young-second-dream-of-high.html))  
 QURAN.RAW  
-GDEAD.RAW | The Greatful Dead tuning their instruments, 1977 (excerpt)  
+GDEAD.RAW | The Greatful Dead tuning their instruments, 1977 (excerpt) (Source: [archive.org](https://archive.org/details/gd1977-12-31_505))   
 CHIMES.RAW | Wind Chimes  
 
 ##5 &#9679;&#9675;&#9679;&#9675; Avant-Garde Music 
-CAGEVARS.RAW | John Cage, Variations II  
+CAGEVARS.RAW | John Cage, Variations II (Source: [Avant Garde Project, UbuWeb](https://archive.org/details/JohnCageagp18))    
 TREATISE.RAW | Cornelius Cardew, Treatise  
 FELDMAN2.RAW | Morton Feldman: King of Denmark (performed by Max Neuhaus) (Source: [UbuWeb](http://www.ubu.com/sound/feldman.html))  
 
