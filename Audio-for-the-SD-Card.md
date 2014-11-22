@@ -32,7 +32,7 @@ NKOREA.RAW | Radio Pyongyang from August 3rd, 1994 just a few weeks after the de
 50SRADIO.RAW | A selection of 1950s radio broadcasts, starting with Sputnik (Source: [archive.org](https://archive.org/details/1950-1959RadioNews))  
 ALIEN.RAW  
 HYPNO.RAW | 1970s self-hypnosis cassette (Source: [Tape Findings](http://www.sweetthunder.org/tapes/weekfiftysix.html))   
-INFOWARS.RAW  
+INFOWARS.RAW | Alex Jones radio show, recorded off air, October 2014  
 LUCIER.RAW | 'I am sitting in a room' by Alvin Lucier (Source: [UbuWeb](http://www.ubu.com/sound/lucier.html))   
 SERMONS.RAW | A selection of sermons from 78 rpm records from the 'Goodbye Babylon' collection (Source: [archive.org](https://archive.org/details/GoodbyeBabylonDisk6), [Dust to Digital](http://www.dust-digital.com/goodbye-babylon/))  
 UFO.RAW | Edward R. Murrow's special report on Flying Saucers from 1949 (Source: [archive.org](https://archive.org/details/1950-1959RadioNews))  
