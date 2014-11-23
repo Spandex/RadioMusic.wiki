@@ -9,7 +9,7 @@
 
 ##Using the module 
 1. [[How to use the Radio Music module|How-to-use-the-Radio-Music-module]]
-1. [[Sound Library|Audio-for-the-SD-Card]]
+1. [[Suggested audio files for the SD Card|Audio-for-the-SD-Card]]
 
 ##Hacking and expanding the module 
 1. [[Reprogramming the module|Reprogramming-the-module]]  
