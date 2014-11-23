@@ -34,20 +34,33 @@ This is how you choose which file to play from the current folder. It works exac
 - Like real radio stations, the files continue to play in the background - they don't re-trigger each time you select a new station.  
 
 ###Start knob   
-This knob sets where the file will play from if you press the RESET button. 
-- It's quite a coarse control, with a resolution of 512 steps. So, if you have a 30 minute radio show, the smallest shift you can make will be around 3.5 seconds. Of course, if you're playing a 4 second loop, the control will be much finer.  
+This knob sets where the file will play from if you press the RESET button. **It does nothing until you press the 'Reset' button!**  
+- It's quite a coarse control, with a resolution of 512 steps. So, if you have a 30 minute radio show, the smallest shift you can make will be around 3.5 seconds. If you're playing a 4 second loop, the control will be finer.  
 
 ###Reset button & LED 
-The Reset button restarts the current track at the point determined by the Start knob or the Start CV input.  
+**TAP** the Reset button restarts the current track at the point determined by the Start knob or the Start CV input.  
 - If you're playing a large file (a 30 minute .raw file is 150mb) it will take a few milliseconds to skip to the end of the file, so the button feels less responsive than it does with smaller files, or the earlier parts of bigger files.  
 
+**HOLD** the Reset button for more than 200ms to change banks. Keep the button held down to skip through all 16 banks.  
+- Bank position is saved on the module after power-down.  
+
+ 
 ###SD Card Slot 
+Full details of the SD file structure are here: [SD Card Details](https://github.com/TomWhitwell/RadioMusic/wiki/SD-Card%3A-Format-%26-File-Structure)
+- It's possible to hot-swap SD cards. If the module detects the SD card has been removed, it will reboot. When the module boots up, it looks for an SD card for a while - the bank LEDs flash when no card is present. After a while it will give up, and you'll need to turn the power on and off.  
 
 ###Tune CV Input 
+This is the CV equivalent of the Station Pot. If the CV changes, the module will immediately re-tune to the relevant station.  
+- The module 'understands' 0v to +5v signals, and is protected against higher or negative voltages.  
+- The CV input is added to the knob position; if the knob is at 12 o'clock and 2.5v is applied to the CV, it's the equivalent of the knob being fully clockwise.  Unfortunately you can't 'pull the pot down' by applying a negative voltage.   
 
 ###Start CV input 
+This is the CV equivalent of the Start pot. Like the start pot, it does nothing until a 'Reset' CV is received. This CV input behaves like the Tune CV - it's zero to +5v, added to the pot position.  
 
 ###Reset Trigger input 
+A positive clock here triggers the reset button. It should not trigger the bank change.  
 
 ###Output 
-
+This is a normal modular-level audio output.  
+- The output level is set by the trimmer on the back of the module  
+- The output is DC coupled  
