@@ -29,6 +29,13 @@
     - Encoding: "Signed 16-bit PCM" 
     - The resulting file will have a .raw suffix. You can't double click to open it again in Audacity, you have to use File / Import / Import Raw Data 
 
+##Copying files in OSX Terminal  
+- rsync is a useful command, if you have a local set of folders that you want to copy onto an SD Card and keep it sync.  
+
+    rsync -va --delete ~/Folder1/ ~/Folder2/   
+
+- [How to use rsync](http://www.bananica.com/Geek-Stuff/Synchronize-two-folders-on-a-Mac-with-Rsync/)  
+
 
 ### Backlog 
 - Load normal Wav files
