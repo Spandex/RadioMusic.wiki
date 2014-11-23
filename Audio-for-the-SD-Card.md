@@ -97,14 +97,14 @@ BREAK7.RAW
 
 ##8 &#9675;&#9675;&#9675;&#9679; Hi-fi Test Records  
 A selection of old Hi-fi test records found on YouTube. Mostly stereo demo records, that I've crushed into a single, relatively lo-fi mono recording.  
-RIGONDA.RAW | 1972 Soviet hi-fi test record (Source: [YouTube](https://www.youtube.com/watch?v=YpckRcRSMPY) Details:[discogs](http://www.discogs.com/release/2731404))  
+RIGONDA.RAW | 1972 Soviet hi-fi test record (Source: [YouTube](https://www.youtube.com/watch?v=YpckRcRSMPY) Details: [discogs](http://www.discogs.com/release/2731404))  
 AFTEST.RAW | Audio Fidelity stereo test (Source: [YouTube](https://www.youtube.com/watch?v=V3Wt_Avpx3E))  
-OBSTACLE.RAW |  Shure Audio Obstacle Course Era III, 1973 (Source: [YouTube](https://www.youtube.com/watch?v=cRlp3V6aSos) Details:[discogs](http://www.discogs.com/Various-Audio-Obstacle-Course-Era-III-The-Shure-Trackability-Test-Record/release/1204527))  
+OBSTACLE.RAW |  Shure Audio Obstacle Course Era III, 1973 (Source: [YouTube](https://www.youtube.com/watch?v=cRlp3V6aSos) Details: [discogs](http://www.discogs.com/Various-Audio-Obstacle-Course-Era-III-The-Shure-Trackability-Test-Record/release/1204527))  
 1912.RAW | Columbia 78rpm Demonstration Record, 1912 (Source: [YouTube](https://www.youtube.com/watch?v=nrG3JzFN8xg))  
 MAYFAIR.RAW | Mayfair Stereo Test Record (Source: [YouTube](https://www.youtube.com/watch?v=izDazYZjVIs))   
 PBELL.RAW |  Packard Bell Stereophonic Demonstration Record (Source: [YouTube](https://www.youtube.com/watch?v=AOdUyocSCGs))  
 PROJECT.RAW | Project 3 Stereo Test Record (Source: [YouTube](https://www.youtube.com/watch?v=JGJxUEBRASA))  
-STFIDEL.RAW |  
+STFIDEL.RAW | Stereo Fidelity Demonstrator (Source: [YouTube](https://www.youtube.com/watch?v=68nLAyzLsrQ))  
 
 ##9 &#9675;&#9679;&#9675;&#9679; Music From Earth    
 This folder includes the musical recordings on the the [Voyager Golden Record](http://voyager.jpl.nasa.gov/spacecraft/goldenrec.html), the 12" gold-plated copper disks placed on board the Voyager interstellar probes launched in 1977. In 2012, the disk on board Voyager 1 left the solar system, 18bn kms from the Sun. The musical selections were made by a committee chaired by Carl Sagan, and include a court gamelan from Java, Chuck Berry, Stravinsky's 'Rite of Spring' and three pieces by Bach. [Full details](http://voyager.jpl.nasa.gov/spacecraft/music.html) [Source: Archive.org](https://archive.org/details/Voyager1)  
