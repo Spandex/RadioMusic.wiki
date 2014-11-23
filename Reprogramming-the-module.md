@@ -1,5 +1,6 @@
 ##Rewriting the firmware
 It's quite possible to rewrite the module firmware using the [Teensy Audio Library](http://www.pjrc.com/teensy/td_libs_Audio.html), which is very powerful - it's easy to synthesise dozens of sines or do various audio effects. 
+- The Audio out is the on-board DAC (pin A14) and is AC Coupled 
 - The pots are analog inputs A9 and A7
 - The CV inputs are analog inputs A8 and A6
 - The reset input is digital pin 9
