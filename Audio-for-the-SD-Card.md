@@ -4,7 +4,9 @@
 - **Before publishing or selling anything created using this material, read about and understand Fair Use laws in your country.**  
 - Some of this material is recorded off-air from internet radio stations in languages that I don’t speak - my apologies if any material is offensive or inappropriate. Some of the material in English also includes strong language and crazy or offensive ideas.  
 
-The following files take up just over 8gb on a SD Card. Email me if you want a copy of the files.  
+The following files take up just over 8gb on a SD Card. 
+[Download audio bundle, 8gb .zip file](https://www.dropbox.com/s/y6007eluzhwd3w2/16gb%20Disk%2023-11-14.zip?dl=0) (Email me for the download password).
+
 
 ##0 &#9675;&#9675;&#9675;&#9675; Broadcast Radio 
 A selection of 30 minute recordings, mainly taken from Internet Radio streams, October 2014.  
