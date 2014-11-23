@@ -41,6 +41,7 @@ FULLER.RAW | Buckminster Fuller reading 'Critical Path' (Source: [UbuWeb](http:/
 BUKOWSKI.RAW | A selection of poems read by Charles Bukowski (Source [UbuWeb](http://www.ubu.com/sound/bukowski.html))  
 CAGEDIR.RAW | Extracts from John Cage's Diary How To Improve The World (You Will Only Make Matters Worse) (Source: [UbuWeb](http://ubu.com/sound/cage_diary.html))  
 ORSON.RAW | Extract from Orson Welles' 1938 War of The Worlds (Source [archive.org](https://archive.org/details/OrsonWellesMrBruns))  
+BURROUGH.RAW | William Burroughs, Extracts from Breakthrough in the Grey Room (Source: [UbuWeb](http://www.ubu.com/sound/burroughs_breakthrough.html))  
 
 ##2 &#9675;&#9679;&#9675;&#9675; Robotic and Scientific Speech 
 AMARILLO.RAW | NOAA Automatic Weather broadcasts, Amarillo. (Source: [Weather Underground](http://www.wunderground.com/wxradio/))   
