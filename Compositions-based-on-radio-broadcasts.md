@@ -25,7 +25,7 @@ It does? Well then it's obvious that that's what it was. If people wanted radios
 JC: It made it possible for me to listen to radio with great interest, no matter what it was doing.  
 *And what did you listen to then?*  
 Anything that I happened to hear. I didn't myself turn on a radio to listen to it; but when I was going through the streets or when a neighbour was playing the radio, and so forth, I listened as though I were listening to a musical instrument.   
-**Did radio become a favourite musical instrument?**  
+*Did radio become a favourite musical instrument?*  
 **Almost as favoured by me as the sounds of traffic.**
 
 - Credo in Us: "The instrumentation for the original performance included... a fourth performer operating a radio and a phonograph... use any station but avoid news programs in the case of a 'national emergency'.
