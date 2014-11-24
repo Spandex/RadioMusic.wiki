@@ -44,10 +44,10 @@ Anything that I happened to hear. I didn't myself turn on a radio to listen to i
  
 ##Other inspiration
 
-Alvin Lucier talking about Morton Feldman: "He told me once that he got the idea for this piece while sitting on the beach at Far Rockaway, Long Island. Occasionally the wind would blow sounds his way, fragments of conversations, music from transistor radios. You’ve had that experience haven’t you? It’s just beautiful when a little sound comes to you on the wind."
-
-Brian Eno recorded US radio broadcasts to use on My Life in the Bush of Ghosts 
-
+- Alvin Lucier talking about Morton Feldman: "He told me once that he got the idea for this piece while sitting on the beach at Far Rockaway, Long Island. Occasionally the wind would blow sounds his way, fragments of conversations, music from transistor radios. You’ve had that experience haven’t you? It’s just beautiful when a little sound comes to you on the wind."  
+- Brian Eno recorded US radio broadcasts to use on My Life in the Bush of Ghosts  
+- Here's a [1997 interview with Robin Rimbaud](https://www.youtube.com/watch?v=Yfuat21E_dg)/Scanner demonstrating how he used a radio scanner in his music.  
+- Akufen's 2002 debut album "My Way"... was entirely built around a series of tiny unrecognizable samples Leclair took from local FM radio, 
 
 
 
