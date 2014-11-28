@@ -41,7 +41,7 @@ StartCVDivider=2
     - The Station knob operates exactly like a radio tuning knob.  
     - But the Start knob does nothing until RESET is pressed.  
     - That's because the Start knob is more sensitive than the Station knob. Station selects from one of maybe 20 or 30 positions, while Start might be one of 512 positions.  It's easier to nudge Start, causing a glitch in the audio, so I left it 'locked' until RESET is pressed. 
-    - However, there are a lot of fun musical opportunities when Start is set to Immediate, so experiment.  
+    - However, there are a lot of fun musical opportunities when Start is set to Immediate, so experiment.  These audio samples [Random Drums](https://soundcloud.com/musicthing/radio-music-random-drums) and [Random Voices](https://soundcloud.com/musicthing/radio-music-random-voices) are easier to achieve when StartCVImmediate=0, as explained in the [Random Beatbox](https://github.com/TomWhitwell/RadioMusic/wiki/Radio-Music-Patch-Recipes#random-beatbox) patch recipe.  
 
 ###StartCVDivider  
 - This number sets the quantisation of the Start CV (and Pot) inputs, to make them less sensitive to noise and movement. Higher numbers = coarser resolution.   
