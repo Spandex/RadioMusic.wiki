@@ -10,8 +10,8 @@ MUTE=0
 DECLICK=15
 ShowMeter=1
 meterHIDE=2000
-TunePotImmediate=1
-TuneCVImmediate=1
+ChanPotImmediate=1
+ChanCVImmediate=1
 StartPotImmediate=0
 StartCVImmediate=0
 StartCVDivider=2
@@ -32,7 +32,7 @@ StartCVDivider=2
 ###meterHIDE  
 - If ShowMeter is true, meterHIDE sets how long the number is shown after changing banks, in milliseconds  
 
-###TunePotImmediate and variations  
+###ChanPotImmediate and variations  
 - These settings determine how the module's knobs and CV inputs behave  
 - If the setting is true (1), then any change in the knob position or CV input will immediately change the channel or the playback position  
 - If the setting is false (0), then knob or CV changes only make a difference when RESET is pressed or a trigger hits the reset input  
