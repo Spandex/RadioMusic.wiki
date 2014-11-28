@@ -9,6 +9,7 @@
 ##Using the module 
 1. [[How to use the Radio Music module|How-to-use-the-Radio-Music-module]]
 1. [[Suggested Audio for the SD Card|Audio-for-the-SD-Card]]
+1. [[Patch Recipes|Radio-Music-Patch-Recipes]]  
 
 ##Hacking and expanding the module 
 1. [[Reprogramming the module|Reprogramming-the-module]]  
