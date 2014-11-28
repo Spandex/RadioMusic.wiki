@@ -18,6 +18,7 @@
 - Build the random beatbox  
     - Patch the Turing Machine output to the Radio Music START input, with the Radio Machine output going to your output mixer. Set the little Turing machine output level control to about 9 o'clock. 
     - Choose a drum loop bank on the Radio Music and adjust Station and Start knobs until you get something good  
+
 ####Extra Sauce  
 - Run the output through a Music Thing Spring Reverb. Patch the 2+4 output into a Maths channel, or other envelope generator. Send that envelope to the CV control input, for random, looping, tempo-synced reverb depth changes.  
 - It's even more fun with non-drum samples  
