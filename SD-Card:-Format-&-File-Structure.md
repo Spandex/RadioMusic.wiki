@@ -11,8 +11,8 @@
 - The module can read up to 16 folders in the top level directory of the SD card
 - Subdirectories will be ignored, folders beyond 16 will be ignored
 - Each folder becomes a bank on the module 
-- Banks are created in xx order [to come] 
-- Each folder can contain up to xx files. More files make it harder to accurately select the files with the knob or control voltage 
+- Banks are filled in ?? order [I still haven't worked out how this works] 
+- Each folder can contain up to 75 files. More files make it harder to accurately select the files with the knob or control voltage 
 
 ## Creating headerless .raw wav files in Audacity 
 - Open your source file - i.e. a stereo MP3
@@ -30,14 +30,15 @@
     - The resulting file will have a .raw suffix. You can't double click to open it again in Audacity, you have to use File / Import / Import Raw Data 
 
 ##Copying files in OSX Terminal  
+- You may find it easier to copy huge files using Terminal, rather than dragging and dropping in Finder.   
 - rsync is a useful command, if you have a local set of folders that you want to copy onto an SD Card and keep it sync.  
 
     rsync -va --delete ~/Folder1/ ~/Folder2/   
 
-- [How to use rsync](http://www.bananica.com/Geek-Stuff/Synchronize-two-folders-on-a-Mac-with-Rsync/)  
+- Read [How to use rsync](http://www.bananica.com/Geek-Stuff/Synchronize-two-folders-on-a-Mac-with-Rsync/) to make sure you understand it before overwriting files!  
 
 
 ### Backlog 
 - Load normal Wav files
 - Automatically handle different bit depths / sample rates 
-- Load compressed mp3/flac files 
+- Load compressed mp3/flac files (unlikely to be possible on this hardware)  
