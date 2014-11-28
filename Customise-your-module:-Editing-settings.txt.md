@@ -3,7 +3,7 @@
 - If no file is found, it will create one on the card, with the default settings  
 - By editing settings.txt you can change how the module responds and behaves in quite significant ways
 - The file is a simple text file you can open in any text editor. Change the numbers to change the behaviour of the module.  
-- If you have any troubles, just delete the settings.txt file. The module will create a new one according to the defaults, which are: 
+- If you have any trouble, just delete the settings.txt file. The module will create a new one according to the defaults, which are: 
 
 ```
 MUTE=0
