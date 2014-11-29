@@ -48,7 +48,7 @@ Anything that I happened to hear. I didn't myself turn on a radio to listen to i
 - Brian Eno recorded US radio broadcasts to use on My Life in the Bush of Ghosts  
 - Here's a [1997 interview with Robin Rimbaud](https://www.youtube.com/watch?v=Yfuat21E_dg)/Scanner demonstrating how he used a radio scanner in his music.  
 - Akufen's 2002 debut album "My Way"... was entirely built around a series of tiny unrecognizable samples Leclair took from local FM radio. ([Source](http://www.higher-frequency.com/e_database/dj_producer/akufen/index.htm))  
- 
+- "Hilversum 2 was precisely in the right place. The red calibration indicator stood right in the middle of the 298-meter wavelength panel... He moved along the dial, and most of the stations came in very clearly. Luxemburg and Rijssel played dance music, a man in Munich said, “Achtung, meine Damen und Herren.” A symphony orchestra was performing in Strasbourg, “here national Program” said a lady in Droitwitch…  Brussels followed, 1 and 2, and London, Paris, Rome - yes, Rome! Hilversum 1, Vienna, Stuttgart, Beromünster! Hans listened to an opera in Paris, to gramophone music from Rome, lovely violin music from Stuttgart. All Europe was present: He traveled in one turn on the dial from Hilversum to Vienna, from Rome to London; the countries lost their borders. The most alien peoples stood next to him - next to him in his little chamber. He heard voices from strangers hundreds of kilometers away as if they were standing next him, and he immediately understood the meaning of what he had reading in so many radio advertisements: 'Make the world your neighbor'" (Leonard Roggeveen, “The Radio Detective”, 1930, quoted in Wireless Imagination by Kahn & Whitehead)  
 
 
 
