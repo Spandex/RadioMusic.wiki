@@ -3,6 +3,7 @@
 - Some, not all, of this material is public domain or creative commons licensed. Where possible, I have tried to find material with CC-BY or more liberal licenses. Check the 'Source' links for details.   
 - **Before publishing or selling anything created using this material, read about and understand Fair Use laws in your country.**  
 - Some of this material is recorded off-air from internet radio stations in languages that I don’t speak - my apologies if any material is offensive or inappropriate. Some of the material in English also includes strong language and crazy or offensive ideas.  
+- **Everything I know about these files is on this page**. If you write to me to ask for more information, license details, contacts or anything else, I will not be able to answer.  
 
 The following files take up just over 8gb on a SD Card.  
 [Download audio bundle, 8gb .zip file](https://www.dropbox.com/s/y6007eluzhwd3w2/16gb%20Disk%2023-11-14.zip?dl=0) (Email me for the download password).
