@@ -5,7 +5,9 @@
 1. [[Preparing your Teensy 3.1|Preparing-the-Teensy-3.1]]
 1. [[Formatting and setting up the SD Card|SD-Card:-Format-&-File-Structure]]  
 1. [[Building the module|Building-the-Radio-Music-module]]
-1. [[Testing and calibration|Testing-and-calibrating-the-Radio-Music-module]]
+1. [[Testing and calibration|Testing-and-calibrating-the-Radio-Music-module]]  
+1. [[PCB Versions|PCB-Version-History]]   
+
 
 ##Using the module 
 1. [[How to use the Radio Music module|How-to-use-the-Radio-Music-module]]
