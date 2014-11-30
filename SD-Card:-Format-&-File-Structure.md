@@ -1,4 +1,5 @@
 ## Setting up files on the Micro SD Card 
+- Use decent branded SD Cards from a reputable supplier. For a few quid, cheapo cards aren't worth the trouble. I've had good results with Sandisk Ultra and Kingston cards, both from Amazon. At the time of writing, a 32gb Sandisk Ultra is £20, a 16gb Kingston is £5.50. 
 - SD Card can be Fat16 or Fat32 formatted. Most SD cards come Fat32 formatted, so you don't need to do anything 
 - They can be up to 32gb 
 - 32gb in the format described below = approximately 100 hours of recording time, 200 x 30 minute files or 16 banks x  12 x  30 minute files. 
