@@ -10,7 +10,7 @@
     - Headerless Wav files 
     - using the .raw suffix 
 - The module can read up to 16 folders in the top level directory of the SD card
-- Subdirectories will be ignored, folders beyond 16 will be ignored
+- Subdirectories will be ignored, folders beyond 16 may cause a crash 
 - Each folder becomes a bank on the module 
 - Banks are filled in ?? order [I still haven't worked out how this works] 
 - Each folder can contain up to 75 files. More files make it harder to accurately select the files with the knob or control voltage 
