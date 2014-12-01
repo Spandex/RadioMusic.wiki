@@ -35,11 +35,12 @@ Notes on Nov 2014 Mouser Order:
 | 2   | 40 pins (cut to fit) | 36 Pin Male Header                         |                              | 649-68000-436HLF                                |
 | 2   | 36 pins (cut to fit) | 36 pin Female Header                       |                              | 517-929974-01-36-RK                             |
 | 2   | FUSE                 | 200ma PTC Poly Fuse                        | F1, F2                       | 652-MFR020-LF                                   |
-| 3   | 100k                 | 1/4W Resistor                              | R9, R19, R20                 | 660-MF1/4LCT52R104G                             |
+| 1   | 100k                 | 1/4W Resistor                              | R19                 | 660-MF1/4LCT52R104G                             |
+| 2   | 22k                  | 1/4W Resistor                              | R9, R20             | tbc                              |
 | 1   | 10k                  | 1/4W Resistor                              | R8                           | 660-MF1/4DCT52A1002F                            |
 | 1   | 1K                   | 1/4W Resistor                              | R7                           | 660-MF1/4DCT52R1001F                            |
-| 5   | 2k                   | 1/4W Resistor                              | R11, R12, R13, R14, R15      | 660-MF1/4LCT52R202J                             |
-| 2   | 200k                 | 1/4W Resistor                              | R10, R21                     | 660-MF1/4DCVTR2003F                             |
+| 5   | 1.5k                   | 1/4W Resistor                              | R11, R12, R13, R14, R15      | tbc                             |
+| 2   | 47k                 | 1/4W Resistor                              | R10, R21                     |                              |
 | 2   | 220R                 | 1/4W Resistor                              | R17, R18                     | 660-MF1/4DCT52R2200F                            |
 | 1   | 330K                 | 1/4W Resistor                              | R5                           | 660-MF1/4DCT52R3303F                            |
 | 2   | 47R                  | 1/4W Resistor                              | R1, R2                       | 660-MFS1/4DCT52R47R0                            |
