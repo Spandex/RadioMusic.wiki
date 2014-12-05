@@ -4,16 +4,15 @@ NB: You will also need:
 - [Micro-B USB Cable](https://www.pjrc.com/store/cable_usb_micro_b.html) - a Kindle cable works fine 
 - MicroSD card, up to 32gb. Teensy developer Paul Stoffregen recommends Sandisk Ultra MicroSD cards
 
+Button colours:   
+- White 611-D6R00F1LFS  
+- Grey 611-D6R10F1LFS  
+- Yellow 611-D6R30F1LFS  
+- Red 611-D6R40F1LFS  
+- Green 611-D6R50F1LFS  
+- Blue 611-D6R60F1LFS  
+- Black 611-D6R90LFS  
 
-[Click to load as a Mouser Project](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=c741f9b048)
-(Updated Nov 2014)
-
-Notes on Nov 2014 Mouser Order:  
-- 200k Resistors 660-mf1/4dcvtr2003f = strange vertical format, not usable 
-- Doesn't agree with rev1 PCBs: LED resistors ordered are 2k 
-- Switches are BLUE! 
-- 47R resistors are weirdly tiny 
-- Only 1 x 100n ceramic, should be 2 
 
 
 
@@ -51,6 +50,19 @@ Notes on Nov 2014 Mouser Order:
 | 1   | TL074                | TL074 Quad Op Amp                          | IC4                          | 595-TL074CN                                     |
 | 1   |                      | YAMAICHI PJS008U-3000-0                    | Vertical SD Card Holder      | MSD-HOLDER-3: www.acmesystems.it/catalog_sdcard |
 | 4   |                      | Thonkiconn Socket                          |                              | Available from Thonk                            |
+
+
+
+[Click to load as a Mouser Project](http://www.mouser.com/ProjectManager/ProjectDetail.aspx?AccessID=c741f9b048)
+(Updated Nov 2014)
+
+Notes on Nov 2014 Mouser Order:  
+- 200k Resistors 660-mf1/4dcvtr2003f = strange vertical format, not usable 
+- Doesn't agree with rev1 PCBs: LED resistors ordered are 2k 
+- Switches are BLUE! 
+- 47R resistors are weirdly tiny 
+- Only 1 x 100n ceramic, should be 2 
+
 
 
 
