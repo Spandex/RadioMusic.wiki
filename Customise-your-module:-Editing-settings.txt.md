@@ -15,6 +15,7 @@ ChanCVImmediate=1
 StartPotImmediate=0
 StartCVImmediate=0
 StartCVDivider=2
+Looping=1
 
 ```
 
@@ -47,3 +48,7 @@ StartCVDivider=2
 - This number sets the quantisation of the Start CV (and Pot) inputs, to make them less sensitive to noise and movement. Higher numbers = coarser resolution.   
     - If the setting is 1, there are 1023 possible Start CV positions. In a 10 minute sample, you can select to a resolution of half a second. 
     - If the setting is 8, there are 128 possible start positions, a resolution of 5 seconds.  
+
+###Looping  
+- If Looping is false (0) then files will only play once after they've been triggered.  
+- This may have an impact on the hot-swapping system, please [report any issues](https://github.com/TomWhitwell/RadioMusic/issues).  
