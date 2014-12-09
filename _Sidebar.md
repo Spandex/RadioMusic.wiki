@@ -6,6 +6,7 @@
 1. [[Building the module|Building-the-Radio-Music-module]]
 1. [[Testing and calibration|Testing-and-calibrating-the-Radio-Music-module]]
 1. [[PCB Versions|PCB-Version-History]]  
+1. [[Schematics|Rev-2-Schematics]]  
 
 ##Using the module 
 1. [[How to use the Radio Music module|How-to-use-the-Radio-Music-module]]
