@@ -42,4 +42,5 @@
 ### Backlog 
 - Load normal Wav files
 - Automatically handle different bit depths / sample rates 
-- Load compressed mp3/flac files (unlikely to be possible on this hardware)  
+- Load compressed mp3/flac files 
+    - This from Paul Stoffregen "Just wanted to let you know Frank B is working on porting the Real Netwoks Helix MP3 code. Already a couple people have managed to get their Teensy to play MP3 files. The code is still pretty rough, but at least it is possible. However, seeking in MP3 is tricky. The data is stored in 26 millisecond overlapping blocks, which isn't nearly as nice to work with as uncompressed audio. It also tends to eat up chunks of CPU time every 26 ms, which might add some noticeable latency."
