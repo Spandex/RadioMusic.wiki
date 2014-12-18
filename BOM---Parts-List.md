@@ -22,7 +22,7 @@ Button colours:
 | 2   | 1N4001               | 1N4001 Diode                               | D5, D6                       | 512-1N4001                                      |
 | 1   | 50K                  | Bourns 3362P Trimmer                       | Output level                 | 652-3362P-1-503LF                               |
 | 1   | 78L05                | 78L05 TO92 5v 100ma voltage regulator      | IC3                          | 512-LM78L05ACZ                                  |
-| 2   | 50k Linear           | ALPHA 9mm Vertical pots (or 100k)          | CHANNEL-POT, TIME-POT        | Bitsbox, Smallbear                              |
+| 2   | 50k Linear           | ALPHA 9mm Vertical pots (or 100k)          | CHANNEL-POT, TIME-POT        | Thonk, Bitsbox, Smallbear                              |
 | 6   | BAT42                | BAT42 Schottky Diode (or other, or 1N4148) | D1, D2, D3, D4, D7, D8       | 78-BAT42-TAP                                    |
 | 2   | BL01RN1A             | BL01RN1A Ferrite Bead (or 10R Resistor)    | L1, L2                       | 81-BL01RN1A1D2B                                 |
 | 2   | 100n                 | Ceramic Cap                                | C5, C8                       | 594-K104K15X7RF5UH5                             |
@@ -48,7 +48,7 @@ Button colours:
 |     |                      | Pins or stackable long pins for Teensy     |                              |                                                 |
 | 1   |                      | 14 pin IC Socket                           |                              | 649-DILB14P-223TLF                              |
 | 1   | TL074                | TL074 Quad Op Amp                          | IC4                          | 595-TL074CN                                     |
-| 1   |                      | YAMAICHI PJS008U-3000-0                    | Vertical SD Card Holder      | MSD-HOLDER-3: www.acmesystems.it/catalog_sdcard |
+| 1   |                      | YAMAICHI PJS008U-3000-0                    | Vertical SD Card Holder      | Thonk, MSD-HOLDER-3: www.acmesystems.it/catalog_sdcard |
 | 4   |                      | Thonkiconn Socket                          |                              | Available from Thonk                            |
 
 
