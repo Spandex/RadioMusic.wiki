@@ -9,6 +9,7 @@
 ##Test Sketches 
 - BLINK: When installing [Teensy Loader](http://www.pjrc.com/teensy/loader.html), you used two blink sketch .hex files to check the upload process was working. Reinstall these on the finished module. If you cut the power trace, you'll need both +/-12v ribbon cable power and USB power to make it work.  If these sketches work, you know the Teensy is happy, and USB connection is healthy.  
 - MODULETEST.INO: To go further, you'll need to install the full [Teensyduino environment](http://www.pjrc.com/teensy/td_download.html). Once that is installed and working (i.e. you can install Blink and see expected results) download and run the [Module Test Sketch](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/ModuleTest).  
+    - NB these are draft notes, written from memory, I'll improve details later  
     - You'll see all the LEDs flash in sequence  
     - The module will generate audio - various sine wave sweeps  
     - Once the startup routine is finished, the 4 LEDs are linked to 2xknobs and 2xCV inputs  
