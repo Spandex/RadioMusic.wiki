@@ -8,12 +8,7 @@
 
 ##Test Sketches 
 - BLINK: When installing [Teensy Loader](http://www.pjrc.com/teensy/loader.html), you used two blink sketch .hex files to check the upload process was working. Reinstall these on the finished module. If you cut the power trace, you'll need both +/-12v ribbon cable power and USB power to make it work.  If these sketches work, you know the Teensy is happy, and USB connection is healthy.  
-- MODULETEST.INO: To go further, you'll need to install the full [Teensyduino environment](http://www.pjrc.com/teensy/td_download.html). Once that is installed and working (i.e. you can install Blink and see expected results) download and run the [Module Test Sketch](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/ModuleTest).  
-    - NB these are draft notes, written from memory, I'll improve details later  
-    - You'll see all the LEDs flash in sequence  
-    - The module will generate audio - various sine wave sweeps  
-    - Once the startup routine is finished, the 4 LEDs are linked to 2xknobs and 2xCV inputs  
-    - If you run the serial monitor in Arduino, you'll see the knob / CV input values as 0-1024. Expect to see some jitter from noise - maybe jumping up and down 10 points (these numbers are smoothed by the firmware later on), but you should be able to move each pot from 0 - 1024 smoothly.  
+- MODULETEST.INO: To go further, you can try the module test sketch in the collateral folder. Details are on this page: [Module Test](https://github.com/TomWhitwell/RadioMusic/tree/master/Collateral/ModuleTest)
 
 ##Reset firmware settings file   
 - The firmware settings file can be edited ways that makes the module behave badly (i.e. excessively sensitive, glitchy).  
