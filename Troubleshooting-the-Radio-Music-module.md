@@ -13,3 +13,10 @@
     - The module will generate audio - various sine wave sweeps  
     - Once the startup routine is finished, the 4 LEDs are linked to 2xknobs and 2xCV inputs  
     - If you run the serial monitor in Arduino, you'll see the knob / CV input values as 0-1024. Expect to see some jitter from noise - maybe jumping up and down 10 points (these numbers are smoothed by the firmware later on), but you should be able to move each pot from 0 - 1024 smoothly.  
+
+##Reset firmware settings file   
+- The firmware settings file can be edited ways that makes the module behave badly (i.e. excessively sensitive, glitchy).  
+- Details of the firmware settings are in the [tweak your settings](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt) page  
+- To reset the settings file and start again, just put the SD card into a computer and delete settings.txt completely. The module will create a new settings.txt the next time it boots up
+
+ 
