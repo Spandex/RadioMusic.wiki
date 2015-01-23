@@ -12,6 +12,7 @@
 ##Using the module 
 1. [[How to use the Radio Music module|How-to-use-the-Radio-Music-module]]
 1. [[Suggested Audio for the SD Card|Audio-for-the-SD-Card]]
+1. [[Audio packs to download|Audio-packs-for-the-Radio-Music-module]]  
 1. [[Patch Recipes|Radio-Music-Patch-Recipes]]  
 1. [[How to tweak your module by editing the settings.txt file|Customise-your-module:-Editing-settings.txt]]  
 
