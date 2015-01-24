@@ -5,3 +5,8 @@ Here's a selection of very poorly spliced tape loops recorded from a Nagra reel-
 
 [Soundcloud audio demo](https://soundcloud.com/musicthing/radio-music-nagra-tape-loops-library)  
 [Download .zip](https://github.com/TomWhitwell/RadioMusic/raw/master/Collateral/Audio/MTM_Tape_Loops.zip) 
+
+###Gamelan Radio  
+by Tom Whitwell   
+A very random selection of snatches of Gamelan music.  
+[Download .zip](https://dl.dropboxusercontent.com/u/1543473/RMGAMELAN.zip)  
