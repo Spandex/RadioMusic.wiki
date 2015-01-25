@@ -1,4 +1,4 @@
-#Troubleshooting and FAQ 
+#Troubleshooting 
 
 ##Before doing anything else  
 - Take a break, ideally overnight. It might be something really obvious (on breadboard, I've often torn up a circuit that wasn't working, before realising the power wasn't switched on)  
@@ -16,5 +16,24 @@
 - The firmware settings file can be edited ways that makes the module behave badly (i.e. excessively sensitive, glitchy).  
 - Details of the firmware settings are in the [tweak your settings](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt) page  
 - To reset the settings file and start again, just put the SD card into a computer and delete settings.txt completely. The module will create a new settings.txt the next time it boots up
+
+#Module FAQ
+
+##What does the rest button do?   
+Reset does this (from my memory)  
+- Check pot position (0-1023)  
+- Check CV input (0-1023)  
+- Average/smooth those readings  
+- Add them together & limit total to 1023  
+- Check length of current file (ie 1,000,000 bytes)  
+- Map the position to the length (ie knob + CV position = 50%, position = byte no. 500,000)  
+- Start playing from chosen position  
+
+If you then switch to another file, it will start from reset point + however long it's been playing since you pressed reset  
+It gets more complicated if you switch to a shorter file  
+File A = 1m bytes long, playing at position 505,000 when you move the channel pot to file B  
+File B  = 100,000 bytes long, starts playing at byte 5,001. Move knob back to A, and it would restart at 5,001+ elapsed time  
+Would be easy enough to change that behaviour - add a store of play head positions for each file, if it was added to the issue log and a popular request  
+
 
  
