@@ -1,3 +1,5 @@
+#Troubleshooting and FAQ 
+
 ##Before doing anything else  
 - Take a break, ideally overnight. It might be something really obvious (on breadboard, I've often torn up a circuit that wasn't working, before realising the power wasn't switched on)  
 - Check the soldering on every point. I sometimes tack one pin on a PCB socket, then forget to do the rest, which gives lots of spurious inconsistent problems  
