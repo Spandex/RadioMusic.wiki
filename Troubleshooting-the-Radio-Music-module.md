@@ -19,7 +19,7 @@
 
 #Module FAQ
 
-##What does the rest button do?   
+##What does the RESET button do?   
 Reset does this (from my memory)  
 - Check pot position (0-1023)  
 - Check CV input (0-1023)  
