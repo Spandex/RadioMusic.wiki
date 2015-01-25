@@ -35,5 +35,10 @@ File A = 1m bytes long, playing at position 505,000 when you move the channel po
 File B  = 100,000 bytes long, starts playing at byte 5,001. Move knob back to A, and it would restart at 5,001+ elapsed time  
 Would be easy enough to change that behaviour - add a store of play head positions for each file, if it was added to the issue log and a popular request  
 
+##Is there any easy way to implement an end of file trigger pulse?  
+The Reset input can electrically act as a digital CV out  
+I just wrote a random clock sketch (top pot = speed, bottom pot = randomness) in 5 minutes, and it works. (digitalWrite replaces digitalRead)   
+But I don't think I'd want to sacrifice reset in for EOF out.  
+
 
  
