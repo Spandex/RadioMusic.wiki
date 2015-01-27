@@ -21,8 +21,8 @@
 - Inside the folders, files can be named however you like, but must be in 8:3 format: NOISE.RAW, GOAT.RAW, HPSCHD.RAW  
 - Rather than explaining it, or messing about with the 20gb+ standard library, the easiest thing is to download this: [Empty SD Card File Format](https://github.com/TomWhitwell/RadioMusic/raw/master/Collateral/ModuleTest/SD_Blank.zip)
 - It's not actually empty; each bank contains birdsong & vinyl sounds, and the final bank contains test tones (so it's 19mb download)  
-- Copy it onto a high quality SD card into the root, so when you open the card on your computer, your just see the folders.  
-- Don't put any other files onto the SD card; the module won't load.  
+- Copy it onto a high quality SD card into the root, so when you open the card on your computer, you just see the folders.  
+- Don't put any other files onto the SD card; the module won't load.  The module should ignore the cruft that OSX creates on SD cards; trashes, spotlight files etc.  
 - Once you put the SD card into the module, it will create a settings.txt file, [which can be edited](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt).  
 
 
