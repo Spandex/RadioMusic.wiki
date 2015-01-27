@@ -15,6 +15,15 @@
 - Banks are filled in ?? order [I still haven't worked out how this works] 
 - Each folder can contain up to 75 files. More files make it harder to accurately select the files with the knob or control voltage 
 
+##SD Card Folder Structure  
+- The card should be structured as 16 folders, named "0", "1", "2" etc (without the quote marks)  
+- Inside the folders, files can be named however you like, but must be in 8:3 format: NOISE.RAW, GOAT.RAW, HPSCHD.RAW  
+- Rather than explaining it, the easiest thing is to download this: [Empty SD Card File Format](https://github.com/TomWhitwell/RadioMusic/raw/master/Collateral/ModuleTest/SD_Blank.zip)
+- It's not actually empty; each bank contains birdsong & vinyl sounds, and the final bank contains test tones (so it's 19mb download)  
+- Copy it onto a high quality SD card into the root, so when you open the card on your computer, your just see the folders.  
+- Don't put any other files onto the SD card; the module won't load.  
+
+
 ## Creating headerless .raw wav files in Audacity 
 - Open your source file - i.e. a stereo MP3
 - Ensure Project Rate is set to 44100 (Bottom left hand corner of the screen) 
