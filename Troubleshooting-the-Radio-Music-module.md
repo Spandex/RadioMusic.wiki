@@ -17,6 +17,14 @@
 - Details of the firmware settings are in the [tweak your settings](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt) page  
 - To reset the settings file and start again, just put the SD card into a computer and delete settings.txt completely. The module will create a new settings.txt the next time it boots up
 
+##Module Test works OK, but I can't get the module to work properly   
+If Module Test is OK, but the module still doesn't work when you put RadioMusic1_1.cpp.hex back onto the module  
+- First of all, take the SD card out; after a few seconds, you should see the 4 lights flash together, and after a few more, you'll hear a thump at the module output as it goes into a slow cycle of auto reboots.   
+- OK? the module firmware is installed and working OK.   
+- NOT OK? You haven't successfully installed the firmware.   
+- If the module is OK and the firmware is in, and it still doesn't work, there is something wrong with the SD card contents. [Details](https://github.com/TomWhitwell/RadioMusic/wiki/SD-Card%3A-Format-%26-File-Structure)  
+
+
 #Module FAQ
 
 ##What does the RESET button do?   
