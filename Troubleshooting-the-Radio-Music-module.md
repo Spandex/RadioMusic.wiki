@@ -26,7 +26,8 @@ If Module Test is OK, but the module still doesn't work when you put RadioMusic1
 
 ##How do I download .hex files from Github?   
 - Github can be slightly counterintuitive  
-- You need to navigate to a file, then click the 'Raw' button  
+- The easiest way to start is to navigate to the [Radio Music homepage](https://github.com/TomWhitwell/RadioMusic), and use the 'Download .zip' button on the right hand side about half way down.  
+- If you need to download a specific file, navigate to the file, then click the 'Raw' button  
 ![](https://raw.githubusercontent.com/TomWhitwell/RadioMusic/master/Collateral/BuildImages/rawbutton.png) 
 - The file will either open in the browser or download  
 - You can 'right click' on the Raw button to choose 'download as' and grab the raw file 
