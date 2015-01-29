@@ -89,6 +89,12 @@ Rev1 board Power Regulator Fix
 Congratulations. You're nearly done.  
 
 ##Mounting the Teensy 
+
+**Remember to cut the power trace first!**
+Read here - [Preparing the Teensy 3.1 for Radio Music](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy-3.1)
+
+***
+
 - There are two ways to mount the Teensy: 
     - The neatest and most secure is to solder it directly to the module
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/19.jpg)  
