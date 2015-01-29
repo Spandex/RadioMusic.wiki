@@ -24,7 +24,8 @@ Fixing the ground bug on the Rev1 boards.
 - Do NOT solder the LEDs yet
 - Next, add the larger components 
     - The SD card has very fine wires, be very slow and patient when placing it and soldering it 
-    - The pins of the button are quite tight - push it in hard to ensure the white base is flush against the PCB 
+    - The pins of the button are quite tight - push it in hard to ensure the white base is flush against the PCB.
+    - Make sure the flat edge on the button matches the flat edge on the PCB silkscreen. 
     - Metal shaft Alpha pots will give a stronger module than the pots used in this prototype. Remove the locating pins on the front of the pots, if you have them. 
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/43.jpg)  
@@ -90,7 +91,7 @@ Congratulations. You're nearly done.
 
 ##Mounting the Teensy 
 
-**Remember to cut the power trace first!**
+**Remember to prepare the teensy first before soldering or mounting**
 
 Read here - [Preparing the Teensy 3.1 for Radio Music](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy-3.1)
 
@@ -103,4 +104,3 @@ Read here - [Preparing the Teensy 3.1 for Radio Music](https://github.com/TomWhi
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/18.jpg)  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/14.jpg)  
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/15.jpg)  
-
