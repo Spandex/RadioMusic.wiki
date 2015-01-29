@@ -22,7 +22,8 @@ Button colours:
 | 2   | 1N4001               | 1N4001 Diode                               | D5, D6                       | 512-1N4001                                      |
 | 1   | 50K                  | Bourns 3362P Trimmer                       | Output level                 | 652-3362P-1-503LF                               |
 | 1   | 78L05                | 78L05 TO92 5v 100ma voltage regulator      | IC3                          | 512-LM78L05ACZ                                  |
-| 2   | 50k Linear           | ALPHA 9mm Vertical pots                    | CHANNEL-POT, TIME-POT        | Thonk, Bitsbox, Smallbear (using 100k pots can lead to           CV instability)|
+| 2   | 50k Linear           | ALPHA 9mm Vertical pots                    | CHANNEL-POT, TIME-POT        | Thonk, Bitsbox, Smallbear 
+Note that previously it was stated that using 100k pots is ok, but it was found in testing that this could lead to CV instability)|
 | 6   | BAT42                | BAT42 Schottky Diode (or other, or 1N4148) | D1, D2, D3, D4, D7, D8       | 78-BAT42-TAP                                    |
 | 2   | BL01RN1A             | BL01RN1A Ferrite Bead (or 10R Resistor)    | L1, L2                       | 81-BL01RN1A1D2B                                 |
 | 2   | 100n                 | Ceramic Cap                                | C5, C8                       | 594-K104K15X7RF5UH5                             |
