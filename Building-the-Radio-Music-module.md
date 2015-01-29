@@ -91,6 +91,7 @@ Congratulations. You're nearly done.
 ##Mounting the Teensy 
 
 **Remember to cut the power trace first!**
+
 Read here - [Preparing the Teensy 3.1 for Radio Music](https://github.com/TomWhitwell/RadioMusic/wiki/Preparing-the-Teensy-3.1)
 
 ***
