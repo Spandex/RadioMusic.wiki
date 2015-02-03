@@ -16,10 +16,10 @@ Bottoms of Rev 1 boards
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/44.jpg)
 
 
-- If you are using a Rev1 board, fix the grounding problem on R21 and R10 by soldering their legs to R13 at the 'super careful' end 
+- If you are using a Rev1 board, fix the grounding problem on R21 and R10 by soldering their legs to R13 at the 'super careful' end. **This is already fixed on the red PCBs from Thonk**.
 
 ![](https://github.com/TomWhitwell/RadioMusic/blob/master/Collateral/BuildImages/42.jpg)  
-Fixing the ground bug on the Rev1 boards. 
+Fixing the ground bug on the Rev1 boards.
 
 - Do NOT solder the LEDs yet
 - Next, add the larger components 
