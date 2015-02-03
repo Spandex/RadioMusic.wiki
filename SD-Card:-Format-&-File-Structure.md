@@ -25,6 +25,11 @@
 - Don't put any other files onto the SD card; the module won't load.  The module should ignore the cruft that OSX creates on SD cards; trashes, spotlight files etc.  
 - Once you put the SD card into the module, it will create a settings.txt file, [which can be edited](https://github.com/TomWhitwell/RadioMusic/wiki/Customise-your-module%3A-Editing-settings.txt).  
 
+# Free software for .raw wav file conversion
+
+Audacity - (Windows, Mac, Linux) - http://audacity.sourceforge.net/
+Sbooth Max (OSX)  - http://sbooth.org/Max/ 
+
 
 ## Creating headerless .raw wav files in Audacity 
 - Open your source file - i.e. a stereo MP3
