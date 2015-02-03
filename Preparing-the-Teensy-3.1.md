@@ -17,7 +17,7 @@
 ##Hardware  
 - The Teensy3.1 is a tiny board that normally comes without any pins
 - There are a couple of things to do before installing it on the module
-- If you are a little out of practice with your soldering you may want to leave these steps until after the main build - [https://github.com/TomWhitwell/RadioMusic/wiki/Building-the-Radio-Music-module](Radio Music Build Document).
+- If you are a little out of practice with your soldering you may want to leave these steps until after the main build - [http://github.com/TomWhitwell/RadioMusic/wiki/Building-the-Radio-Music-module](Radio Music Build Document).
 
 ###Cut the USB power trace
 - When installing a Teensy with external power, you need to cut the tiny power trace between these pads on the underside of the board. The stock board is fully powered over USB. 
