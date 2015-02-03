@@ -27,8 +27,8 @@
 
 ## Free software for headerless .raw wav file conversion
 
-Audacity - (Windows, Mac, Linux) - http://audacity.sourceforge.net/
-Sbooth Max - Quick batch conversion (OSX)  - http://sbooth.org/Max/ 
+- Audacity - (Windows, Mac, Linux) - http://audacity.sourceforge.net/
+- Sbooth Max - Quick batch conversion (OSX)  - http://sbooth.org/Max/ 
 
 ## Creating headerless .raw wav files in Audacity 
 - Open your source file - i.e. a stereo MP3
