@@ -8,6 +8,7 @@
 The following files take up just over 8gb on a SD Card.  
 [Download audio bundle, 8gb .zip file](https://www.dropbox.com/s/y6007eluzhwd3w2/16gb%20Disk%2023-11-14.zip?dl=0) (Email me for the download password).  
 [Mirror 1 (Google Docs, no Password)](https://drive.google.com/file/d/0B1xKijOXeIWqWFVYQzZpUzRZRFk/view)  
+[Mirror 2 (HTTP)](http://thonk.rakumin.org/)
 
 ##0 &#9675;&#9675;&#9675;&#9675; Broadcast Radio 
 A selection of 30 minute recordings, mainly taken from Internet Radio streams, October 2014.  
